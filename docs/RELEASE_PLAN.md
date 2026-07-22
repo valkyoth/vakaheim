@@ -88,6 +88,7 @@ replace or renumber it.
 | State CFT/HA including framework/report/export/hunt/content/metric journals, independently witnessed scheduler fence, raw quorum, tenant/MSSP propagation, distributed query, discovery/routing/proxy trust, SRE/DR/scale/admin | `v0.459.0` through `v0.484.1`, especially `v0.465.1`–`v0.482.0` |
 | Mandatory MSSP hierarchy, unified isolated SOC workflow, customer security profiles, contracts/entitlements, contacts/escalation, SLA calendars, trustworthy usage/resource metering, contract-envelope tracking, consumption statements and customer/provider portals | `v0.474.2`–`v0.474.27` |
 | AI workload monitoring/detection and optional proposal-only governed assistance | `v0.20.14`, `v0.30.5`, `v0.485.0`–`v0.485.14` |
+| Manageable assurance profiles, regulated/PCI DSS evidence support, sovereign governance receipts, cross-domain release proofs, causal impact analysis and compartmented operation | `v0.521.0`–`v0.521.12`; profile availability is mandatory, activation above Core is tenant-optional |
 | Regulated cryptographic-mode claims require an applicable validated boundary or explicit rejection | `v0.530.0` |
 | Every optional 1.0 capability has a binding decision and implementation-or-non-goal closure | `v0.100.1`–`v0.100.2`, reserved closures, audited at `v0.730.0` |
 
@@ -111,6 +112,7 @@ stops must all pass before 1.0.
 | SOC operational measurement | Alert quality/workload and incident/corrective-action metrics with governed dashboards/exports at `v0.406.0`–`v0.406.3` |
 | AI-era monitoring and safely bounded assistance | AI workload telemetry/detection plus proposal-only assistance, provenance, prompt-injection isolation, grounding, TEVV, drift and local/external execution boundaries at `v0.20.14`, `v0.30.5` and `v0.485.0`–`v0.485.14`; autonomous authority is excluded |
 | Mandatory managed-security service | Hierarchy and unified isolated SOC work at `v0.474.2`–`v0.474.6`; customer profiles, contract/SLA metadata, usage/resource metering, commitment tracking, statements, portals, HA and independent closure at `v0.474.7`–`v0.474.27` |
+| Ordinary, regulated and high-sensitivity deployments without policy overload | Core/Regulated/Sovereign/Compartmented profile constitution, PCI DSS evidence profile, compact governance passports, signed decisions, declassification, causal invalidation, drift handling, constrained compute, isolation and manageability closure at `v0.521.0`–`v0.521.12`; Core remains the default and advanced profiles are explicit tenant choices |
 | Conditional advanced scope cannot disappear | External query-in-place closes at `v0.101.3`, DSPM/EASM at `v0.298.6`, passive OT/ICS at `v0.318.6`, and named national NIS2 profiles at `v0.360.15`; each is implemented or a tested explicit 1.0 non-goal |
 | Production assurance across every admitted plane | State-specific HA at `v0.459.0`–`v0.474.27`; performance/fuzz/formal/chaos/compatibility at `v0.540.0`–`v0.610.0`; independent assessment, betas and exact-candidate qualification at `v0.620.0`–`v1.0.0-rc.N` |
 
@@ -241,6 +243,10 @@ replacement are also mandatory parts of that baseline, not later options.
 The framework-neutral incident workflow/package engine/default pack and admitted
 named-pack implementations are required 1.0 work. ENISA/NIS2/DORA/GDPR pack
 activation is tenant-optional; implementation cannot be silently skipped.
+The `v0.521.0`–`v0.521.12` assurance-profile implementation is likewise required
+before 1.0, but only Core is active by default. Regulated, Sovereign and
+Compartmented activation is a tenant choice, not an option to omit their tested
+implementation or a reason to impose their workflows on Core customers.
 
 | Option | Binding decision/closure |
 | --- | --- |
@@ -13335,6 +13341,411 @@ Exit criteria: workflows expose and execute only policy-authorized outcomes with
 complete audit linkage. `v0.520.0 implementation stop reached. Run pentest for
 this exact commit.`
 
+### v0.521.0 — Deployment Assurance Profile Constitution
+
+Status: planned
+
+Goal: serve ordinary, regulated, sovereign and compartmented customers without
+making advanced compliance machinery part of every customer's daily operation.
+
+Deliverables:
+
+- signed `Core`, `Regulated`, `Sovereign` and `Compartmented` profile identities,
+  scope, prerequisites, inherited controls, non-claims and compatibility rules;
+- `Core` as the complete default SIEM profile with no implied compliance claim,
+  while higher profiles are explicit per-tenant or per-workload activation;
+- monotonic profile composition: higher profiles add controls but cannot weaken
+  tenant isolation, evidence integrity, authorization, audit or loss truth;
+- activation, dry-run impact, approval, rollback and emergency-disable contracts;
+- inactive-profile rule forbidding mandatory passports, approval queues, policy
+  alerts or specialist UI for Core tenants, with bounded hot-path overhead.
+
+Verification:
+
+- profile-lattice, missing prerequisite, stale activation and downgrade tests;
+- prove Core ingest, detection, query, incident and response workflows operate
+  without configuring regulated, sovereign or classified policy artifacts;
+- configuration and UI usability study plus inactive-profile performance budget.
+
+Exit criteria: advanced assurance is available by explicit choice, while the
+ordinary SIEM remains complete, understandable and operationally independent.
+`v0.521.0 implementation stop reached. Run pentest for this exact commit.`
+
+### v0.521.1 — Regulated Monitoring And PCI DSS Evidence Profile
+
+Status: planned
+
+Goal: support regulated monitoring evidence without claiming that a SIEM alone
+makes an organization compliant.
+
+Deliverables:
+
+- Regulated-profile control-evidence vocabulary for monitoring scope, log-source
+  coverage, access review, audit, retention, time quality, detection, response
+  and evidence gaps without enabling sovereign/classified controls;
+- evidence-only boundary distinct from the incident-handling framework-pack set:
+  it maps observed proof but cannot create incident authority or obligations;
+- signed optional PCI DSS v4.0.1 evidence profile sourced from the official
+  [PCI SSC Document Library](https://www.pcisecuritystandards.org/document_library/),
+  with exact source edition, retrieval date, digest, requirement identifiers,
+  applicability owner and review expiry;
+- cardholder-data-environment and responsibility-scope inputs owned by the
+  customer or assessor, never inferred by Vakaheim from observed telemetry;
+- `SatisfiedByEvidence`, `Partial`, `ExternalControl`, `NotObserved`, `Unknown`
+  and `NotApplicable` outcomes with cited artifacts and reviewer identity;
+- explicit non-claim that a pack, report or passing check is certification,
+  attestation, legal advice or proof of organizational compliance.
+
+Verification:
+
+- official-source/version drift, missing scope, stale evidence and contradictory
+  responsibility/applicability fixtures;
+- prove missing telemetry remains a gap and an external control cannot become a
+  Vakaheim-observed success;
+- independent PCI-qualified or equivalent subject-matter review and pentest of
+  evidence access, report integrity and cross-tenant separation.
+
+Exit criteria: regulated customers obtain reviewable monitoring evidence while
+Core customers receive no PCI workflow, terminology or implied claim by default.
+`v0.521.1 implementation stop reached. Run pentest for this exact commit.`
+
+### v0.521.2 — Compact Data Governance Passport And Inheritance
+
+Status: planned
+
+Goal: carry governance restrictions across derived data without copying a large
+policy document into every event or forcing passport administration on Core.
+
+Deliverables:
+
+- compact versioned data-passport reference binding tenant, data class,
+  classification/compartments, purpose, residency, retention, legal/policy basis,
+  permitted processing and active policy epoch where the selected profile needs it;
+- canonical full passport stored once as governed control state, with events and
+  artifacts carrying stable authenticated references and necessary hot-path tags;
+- monotonic inheritance for facts, indexes, caches, aggregates, findings, alerts,
+  incidents, reports, AI artifacts, exports, backups, spills and diagnostics;
+- exact conflict, saturated/mixed-jurisdiction, unknown and fail-closed semantics;
+- Core mapping that reuses ordinary `v0.8.0` labels and adds no separate passport
+  authoring workflow unless a higher profile is activated.
+
+Verification:
+
+- every direct/derived surface, multi-input join and policy-epoch migration;
+- attempts to drop classification, compartment, purpose, residency, retention or
+  releasability restrictions through projection, cache, export or restore;
+- storage/cardinality/per-event overhead comparison for Core and higher profiles.
+
+Exit criteria: governed derivatives cannot become less restricted than their
+inputs, and compact references keep ordinary operation bounded.
+`v0.521.2 implementation stop reached. Run pentest for this exact commit.`
+
+### v0.521.3 — Execution Environment Assurance Passport
+
+Status: planned
+
+Goal: describe whether a node or worker is eligible for sensitive processing
+without treating a deployment label or self-report as proof.
+
+Deliverables:
+
+- signed environment passport binding node/workload identity, operator, region,
+  jurisdiction, build/config identity, admitted assurance, crypto mode, key and
+  policy epochs, allowed data/operation classes, validity and evidence references;
+- integration with `v0.456.1` assurance and `v0.44.10` fence assurance as separate
+  dimensions that cannot silently upgrade one another;
+- profile-specific eligibility rules: Core needs ordinary authenticated placement,
+  while stronger evidence is required only by activated higher profiles;
+- unavailable, expired, revoked, contradictory and `Unverifiable` outcomes.
+
+Verification:
+
+- forged/self-asserted jurisdiction, stale attestation, wrong build/region,
+  profile confusion, node replacement and mixed-version passport tests;
+- prove a valid environment passport cannot override data or operation policy;
+- Core scheduling equivalence with the passport feature inactive.
+
+Exit criteria: sensitive work runs only on environments proving the selected
+profile's requirements, without raising the baseline claim for ordinary nodes.
+`v0.521.3 implementation stop reached. Run pentest for this exact commit.`
+
+### v0.521.4 — Governed Operation Intent
+
+Status: planned
+
+Goal: represent each sensitive read, derivation, movement or destruction request
+as an exact bounded intent before policy evaluation.
+
+Deliverables:
+
+- canonical operation intent for query, join, index, detect, AI process, backup,
+  restore, replicate, fail over, export, notify, ticket, respond, declassify,
+  delete and create derived state;
+- bindings to tenant, actor, device/workload, source and destination, dataset or
+  snapshot, purpose, requested mode, profile, approvals and audit context;
+- idempotent identity, expiry, nonce, size/work bounds and canonical digest;
+- adapters that reuse existing plan capabilities, action envelopes and export/
+  scheduler identities instead of creating parallel authority systems.
+
+Verification:
+
+- omitted, ambiguous, replayed, overbroad, wrong-purpose and wrong-destination
+  intents across every operation family;
+- intent/capability/action/export identity equivalence and confused-deputy tests;
+- bounded canonical-codec fuzzing and Core no-extra-approval workflow checks.
+
+Exit criteria: every governed operation has one exact reviewable identity, while
+existing Core operations do not require duplicate authorization objects.
+`v0.521.4 implementation stop reached. Run pentest for this exact commit.`
+
+### v0.521.5 — Signed Governance Decision Receipt
+
+Status: planned
+
+Goal: produce and revalidate one proof of the independent policy vetoes that
+authorized or constrained a governed operation.
+
+Deliverables:
+
+- signed `Allow`, `ConstrainedAllow`, `ApprovalRequired`, `Deny` and `Unknown`
+  receipt with intent digest, data/environment passports, actor/workload
+  capability, policy/framework/profile epochs, constraints, expiry and nonce;
+- independent authorization, security, privacy, residency, retention, legal-pack
+  and profile decisions composed by unanimous required-veto semantics;
+- pre-execution revalidation and durable binding to result, effect, receipt or
+  explicit unknown outcome, closing policy-change/time-of-check races;
+- redacted explanation safe for the caller plus protected full audit evidence;
+- deterministic, bounded, side-effect-free evaluation with no network, filesystem,
+  random, ambient wall-clock or AI authority inside the policy evaluator.
+
+Verification:
+
+- stale/replayed/substituted receipts, missing veto, changed data/destination,
+  expiry, approval revocation and failover/restore races;
+- prove legal or compliance policy cannot grant access denied by authorization or
+  security, and denial explanations leak no protected policy/data;
+- Core path reuses existing permits and stays within the inactive-profile budget.
+
+Exit criteria: sensitive execution proves every required authority agreed to the
+exact operation, and no compliance layer can become an authorization bypass.
+`v0.521.5 implementation stop reached. Run pentest for this exact commit.`
+
+### v0.521.6 — Cross-Domain Release And Declassification Proof
+
+Status: planned
+
+Goal: prevent any classified or restricted write-down without explicit scoped
+authority and evidence.
+
+Deliverables:
+
+- signed release proof binding exact source roots, result/payload digest, source
+  and target classification/compartments/releasability, recipient, purpose,
+  policy epoch, reason, approver roles/quorum, expiry, nonce and audit record;
+- mandatory higher-profile gate for query results, dashboards/reports, caches,
+  indexes, AI artifacts, notifications, tickets, exports, backups, failover and
+  response payloads that cross a governed boundary;
+- declassification revocation/supersession, partial release, redaction and
+  recipient-specific derivation semantics;
+- no effect on unclassified Core data unless a customer explicitly labels and
+  activates a governed release boundary.
+
+Verification:
+
+- missing/stale/replayed proof, target substitution, alternate egress path,
+  cache/projection bypass, revoked approver and post-approval source change;
+- complete egress inventory and cross-domain red-team campaign;
+- prove ordinary same-domain Core delivery remains unchanged.
+
+Exit criteria: no active governed boundary can be lowered through any direct or
+derived path without a verified release proof.
+`v0.521.6 implementation stop reached. Run pentest for this exact commit.`
+
+### v0.521.7 — Causal Dependency And Impact Graph
+
+Status: planned
+
+Goal: determine the downstream security impact of compromised, revoked, corrected
+or invalidated evidence and control inputs.
+
+Deliverables:
+
+- typed dependency edges from source capsules through facts, entity decisions,
+  rule/model/content versions, findings, alerts, incidents, assessments,
+  obligations, reports, exports, AI artifacts and response decisions;
+- immutable invalidation/supersession events and bounded forward impact traversal;
+- `Unaffected`, `NeedsReview`, `Stale`, `Quarantined`, `Retracted` and `Unknown`
+  impact outcomes without deleting historical truth;
+- idempotent reassessment scheduling, affected-customer isolation, completeness
+  limits and signed impact reports;
+- reuse of ordinary provenance data so Core gains incident-quality lineage without
+  requiring sovereign passports or classified workflows.
+
+Verification:
+
+- source, connector, parser, rule, content signer, model, worker, key and policy
+  compromise across deep/fan-out/cyclic dependency shapes;
+- missing-edge, partial-history, late-discovered compromise, repeated invalidation
+  and cross-tenant contamination tests;
+- reference-graph comparison, traversal budgets and deterministic replay.
+
+Exit criteria: Vakaheim can state which downstream conclusions may no longer be
+trusted and why, without rewriting the original evidence.
+`v0.521.7 implementation stop reached. Run pentest for this exact commit.`
+
+### v0.521.8 — Governance Drift Observation And Safe Reconciliation
+
+Status: planned
+
+Goal: continuously detect when actual placement, processing or derived state no
+longer matches an activated governance profile.
+
+Deliverables:
+
+- reconciliation of profile/policy epochs, environment passports, placement,
+  replicas, backups, exports, indexes, AI workers, key domains and audit health;
+- durable drift findings with exact expected/observed state, confidence,
+  completeness, affected scope and causal evidence;
+- safe automatic actions limited to stop-new-movement, deny-new-work, mark stale,
+  quarantine or request approval; destructive changes and legal conclusions remain
+  explicitly approved operations;
+- Core mode limited to ordinary security/configuration drift without compliance
+  noise, sovereign topology requirements or mandatory reconciliation dashboards.
+
+Verification:
+
+- stale policy, illegal destination, forgotten backup, projection drift, witness/
+  key outage, false observation and control-plane partition;
+- automation storm, availability pressure, malicious drift input and destructive-
+  action escalation tests;
+- Core alert-volume and operator-workload regression measurement.
+
+Exit criteria: activated profile drift becomes visible and safely contained, while
+ordinary customers are not flooded with inapplicable compliance findings.
+`v0.521.8 implementation stop reached. Run pentest for this exact commit.`
+
+### v0.521.9 — Constrained Query And Compute-To-Data Modes
+
+Status: planned
+
+Goal: answer approved questions when raw sensitive data cannot move or ordinary
+query shapes reveal too much.
+
+Deliverables:
+
+- profile-governed remote sealed query, bounded aggregate, redacted result,
+  hash-witness and local compute-to-data modes over existing VQL contracts;
+- minimum-cohort/contribution limits, repeated-query budget, differencing
+  detection and result-size/timing/access-pattern policy where required;
+- output passport, coverage state, governance receipt and release proof binding;
+- explicit supported mitigations and non-claims for traffic, timing, cache and
+  microarchitectural leakage;
+- no padding, delay, cohort or private-query cost on Core unless selected by a
+  tenant policy for a particular dataset/query class.
+
+Verification:
+
+- differencing, tiny cohort, repeated query, result-size/timing, cache/index and
+  coordinator/worker substitution attacks;
+- local/remote result and coverage equivalence under policy constraints;
+- Core latency/resource comparison with all constrained modes inactive.
+
+Exit criteria: high-sensitivity queries either use an admitted constrained mode
+or fail closed, without taxing ordinary query execution by default.
+`v0.521.9 implementation stop reached. Run pentest for this exact commit.`
+
+### v0.521.10 — Compartmented Runtime And Key-Domain Isolation
+
+Status: planned
+
+Goal: make the strongest profile a real deployment boundary rather than extra
+labels inside one god-mode process.
+
+Deliverables:
+
+- classification/compartment-aware process, worker-pool, storage, cache, spill,
+  index, audit and key-release domains with documented platform profiles;
+- subject, device and workload weakest-link authorization for compartment access;
+- scoped key-provider operations that never expose root/deployment/unrestricted
+  tenant keys to the main SIEM process;
+- separately deployable cross-domain release and audit roles, memory/no-dump/
+  swap/locked-memory options and honest microarchitectural non-claims;
+- Core and Regulated deployments remain able to consolidate ordinary workers and
+  keys according to their existing tenant-isolation model.
+
+Verification:
+
+- confused deputy, wrong compartment, process compromise, key-provider abuse,
+  crash dump/swap configuration, shared cache/spill and noisy-neighbor attacks;
+- separate-process/VM/host deployment matrices and unavailable-domain behavior;
+- prove stronger isolation is never claimed from labels alone.
+
+Exit criteria: Compartmented operation has independently testable blast-radius
+boundaries, while less sensitive deployments retain simpler topology choices.
+`v0.521.10 implementation stop reached. Run pentest for this exact commit.`
+
+### v0.521.11 — Profile Administration And Complexity Budget
+
+Status: planned
+
+Goal: make assurance controls operable by the customers who select them and
+invisible to those who do not.
+
+Deliverables:
+
+- profile-aware setup wizard, prerequisite check, dry-run, activation summary,
+  effective-policy explanation, health view and controlled downgrade workflow;
+- role-specific Core, Regulated, Sovereign and Compartmented documentation,
+  examples, runbooks, troubleshooting and support boundaries;
+- UI/API filtering that hides inactive profile objects and terminology while
+  preserving an auditable expert view for activated profiles;
+- published per-profile CPU, memory, storage, latency, operator-role, ceremony,
+  alert-volume and maintenance-cost budgets;
+- migration path from Core to stronger profiles without re-ingest where policy
+  permits, and explicit reclassification/re-encryption work where it does not.
+
+Verification:
+
+- clean-room operation by ordinary SOC, regulated assessor, sovereign operator
+  and compartment security roles;
+- accidental activation, partial setup, abandoned migration, downgrade and
+  support-bundle leakage tests;
+- measured Core versus each activated profile on the same reference workload.
+
+Exit criteria: customers see only the complexity they selected, and every higher
+assurance cost and prerequisite is measurable before activation.
+`v0.521.11 implementation stop reached. Run pentest for this exact commit.`
+
+### v0.521.12 — Assurance Profile Integration And Claim Closure
+
+Status: planned
+
+Goal: close profile isolation, high-sensitivity security and compliance non-claims
+before cryptographic-mode and production qualification work.
+
+Deliverables:
+
+- end-to-end Core, Regulated, Sovereign and Compartmented reference deployments;
+- profile/control/plane/egress matrix proving which controls are active, dormant,
+  unavailable or unsupported in every topology;
+- PCI DSS evidence-profile source freshness and non-certification review;
+- complete passport/intent/receipt/release/impact/drift/constrained-query/isolation
+  evidence chain with upgrade, failover, backup/restore and air-gap behavior;
+- signed residual-risk, unsupported-combination and customer-responsibility record.
+
+Verification:
+
+- ordinary customer exercise with no advanced-profile administration;
+- regulated evidence assessment and sovereign/compartmented cross-domain attack
+  exercises, including policy outage and conflicting authority;
+- independent authorization, privacy/compliance, classified-system architecture,
+  usability, performance and exact-commit pentest reviews.
+
+Exit criteria: every profile has an honest bounded claim, higher assurance cannot
+weaken Core, and Core remains a manageable full SIEM rather than a compliance
+framework requiring specialist administration.
+`v0.521.12 implementation stop reached. Run pentest for this exact commit.`
+
 ### v0.530.0 — Approved Cryptographic Mode Admission
 
 Status: planned
@@ -13397,6 +13808,8 @@ Deliverables:
 - WAL/segment/index/raw/cold/retention/compaction/scrub/backup capacity results;
 - exact customer ingest/storage meter overhead, accuracy, cardinality and
   reconciliation results under ordinary and failover load;
+- Core versus activated passport/inheritance/impact-index storage and ingest
+  overhead, including the hard inactive-profile budget from `v0.521.0`;
 - exact reference systems, data distributions, schemas, encryption and commits.
 
 Verification:
@@ -13426,7 +13839,9 @@ Deliverables:
 - analyst/API/ServiceNow/export reconciliation, SOC metric and optional local-AI
   concurrency, cancellation, fairness and worst-case cost results.
 - unified MSSP queue, customer/provider usage portal, SLA calculation, usage
-  aggregation, contract comparison, statement and service-review capacity results.
+  aggregation, contract comparison, statement and service-review capacity results;
+- Core versus Regulated/Sovereign/Compartmented policy decision, constrained-
+  query, impact traversal, drift and operator-workflow capacity results.
 
 Verification:
 
@@ -13454,6 +13869,8 @@ Deliverables:
   failover RPO/RTO and duplicate-effect/deadline invariants;
 - MSSP hierarchy/customer lifecycle plus meter/aggregate/contract/statement/
   external-delivery failover RPO/RTO and no-duplicate-count invariants;
+- profile activation, passport/receipt/release-proof state and governance-drift
+  failover RPO/RTO without weakening or unexpectedly upgrading a tenant profile;
 - topology, hardware, placement, tenant, workload and fault schedule evidence.
 
 Verification:
@@ -13481,6 +13898,8 @@ Deliverables:
   and AI telemetry format fuzz campaigns;
 - customer/contact/contract/SLA, meter/resource-envelope, statement and external-
   business-system envelope format fuzz campaigns;
+- assurance-profile, passport, operation-intent, governance-receipt, release-
+  proof, impact-report and PCI evidence-profile format fuzz campaigns;
 - normative positive/negative conformance and differential/metamorphic corpora;
 - coverage, sanitizer-equivalent instrumentation and residual gap inventory.
 
@@ -13507,6 +13926,8 @@ Deliverables:
   external-sync unknown-outcome state models;
 - hunt/promotion, content rollout/effectiveness, export cursor/outcome and MSSP
   delegated-authority, meter aggregation, contract comparison and statement models;
+- assurance-profile monotonicity, unanimous policy veto, derived-passport
+  inheritance, release-proof non-bypass and causal-impact state models;
 - Loom/first-party deterministic schedules for admitted concurrency contracts;
 - Miri, unsafe inventory, allocator-failure and architecture-width evidence.
 
@@ -13543,6 +13964,8 @@ Verification:
   select/send/checkpoint, AI provider/local runtime, MSSP delegation, meter
   aggregation, contract-envelope activation, statement finalization/correction
   and external commercial-system delivery boundaries;
+- faults at profile activation, passport/receipt publication, cross-domain
+  release, impact reassessment and governance-drift containment boundaries;
 - stale/partial restore, corrupt backup, uncertain clock and operator error;
 - replacement-machine clone, old air-gap bundle, missing/conflicting witness,
   counter reset and read-only recovery/reconciliation under effect-disable gates;
@@ -13567,7 +13990,8 @@ Deliverables:
 
 - wire/storage/API/CLI/rule/content/hunt/export/schema/SDK/framework-package/
   OCSF/OpenTelemetry/Sigma/ATT&CK/CACAO/OpenC2/report-template/named-provider
-  and MSSP customer/meter/contract/statement compatibility matrices;
+  and MSSP customer/meter/contract/statement plus assurance-profile/passport/
+  receipt/release-proof/PCI-evidence compatibility matrices;
 - install, migration, rolling upgrade, rollback and downgrade-boundary evidence;
 - reproducible builds, archives, packages, SBOM, provenance and signatures.
 
@@ -13718,6 +14142,9 @@ Deliverables:
   optional export, named-provider, SOC metric and AI enabled/disabled exercises;
 - mandatory MSSP customer provisioning, unified SOC queue, contract/SLA, usage/
   resource statements, service review, dispute and offboarding exercises;
+- Core and Regulated profile exercises proving the former has no advanced-policy
+  administration and the latter produces scoped PCI evidence without a
+  certification claim;
 - issue telemetry, support bundles, triage and safe feedback procedures.
 
 Verification:
@@ -13744,6 +14171,8 @@ Deliverables:
 - framework/obligation/report/external-sync HA under tenant isolation;
 - export/hunt/content/metric HA plus mandatory MSSP hierarchy, metering, contract-
   statement and customer-commercial-metadata isolation;
+- profile/passport/receipt/impact/drift state HA with mixed-profile tenant
+  isolation and Core workload equivalence;
 - failover, observability, support and issue-evidence procedures.
 
 Verification:
@@ -13768,6 +14197,8 @@ Deliverables:
 - multi-region placement/failover/residency beta deployments;
 - air-gap install, trust, update, content, backup and transfer workflows;
 - disconnected first-party/ATT&CK/framework/AI-model update and no-egress proofs;
+- Sovereign and Compartmented passport, constrained-query, cross-domain release,
+  isolated key/process and drift-reconciliation exercises;
 - offline customer usage/contract-statement operation and signed evidence-file
   transfer/reconciliation without requiring an external commercial system;
 - mode-specific support, evidence exchange and limitation documentation.
@@ -13880,7 +14311,10 @@ Deliverables:
 - mandatory MSSP audit proving every `v0.474.2`–`v0.474.27` isolation, customer,
   SLA, metering, resource-attribution, contract-monitoring and HA stop passed;
 - mandatory first-party content, current OCSF/OpenTelemetry/ATT&CK/Sigma support,
-  hunt/effectiveness/export/onboarding/SOC-metric and AI closure audit.
+  hunt/effectiveness/export/onboarding/SOC-metric and AI closure audit;
+- mandatory assurance-profile audit proving `v0.521.0`–`v0.521.12` passed, Core
+  stays default/manageable, advanced activation is explicit, and PCI output
+  cannot imply certification or infer customer scope.
 
 Verification:
 
@@ -13899,6 +14333,9 @@ Verification:
 - reject any attempt to mark MSSP, customer administration, resource metering or
   contract-consumption reporting as optional, deferred or satisfied solely by an
   external product;
+- reject a release where advanced profiles are missing, where Core requires
+  their administration, or where a profile/PCI evidence report overstates its
+  compliance, legal, certification or classified-security claim;
 - scan APIs/configuration/UI/docs for implied or orphaned support claims;
 - independent scope-closure and product-claim pentest.
 
@@ -13917,7 +14354,8 @@ Deliverables:
   submission-receipt, external-sync, export, hunt, content/effectiveness,
   OCSF/OpenTelemetry/Sigma/ATT&CK/CACAO/OpenC2, named-provider, AI, MSSP customer/
   contract/meter/resource-envelope/statement/external-delivery, schema and SDK
-  baselines;
+  plus assurance-profile/passport/intent/receipt/release-proof/impact-report and
+  PCI evidence-profile baselines;
 - compatibility manifests, migration guarantees and explicit unstable exclusions;
 - change-control rule allowing only security/correctness/release-blocking fixes.
 
@@ -13944,7 +14382,8 @@ Deliverables:
 - application packages, approved signed framework packs, regulatory templates,
   first-party content, ATT&CK/schema/semantic-convention fixtures, AI model/
   prompt assets where admitted, metering/contract-statement/external-envelope
-  conformance corpora, archives, SBOM, provenance, checksums and signing procedures;
+  and assurance-profile/passport/receipt/release-proof/PCI-evidence conformance
+  corpora, archives, SBOM, provenance, checksums and signing procedures;
 - installation metadata and publication prohibition for every internal crate.
 
 Verification:
@@ -13980,6 +14419,9 @@ Verification:
 - mandatory MSSP hierarchy, unified SOC, customer lifecycle, SLA, ingest/storage/
   CPU/memory meters, contract envelopes/statements, portals, failover and external-
   system reconciliation;
+- Core/Regulated/Sovereign/Compartmented deployment qualification, including
+  inactive-profile manageability, PCI non-claim evidence, governance decisions,
+  cross-domain release, causal impact, drift and isolation;
 - final independent full-product pentest with no critical/high finding.
 
 Exit criteria: every 1.0 gate passes on one exact commit; any change requires a
@@ -14175,6 +14617,20 @@ explicit maintainer authorization and never publishes internal crates.
   switch behave correctly for queued, in-flight and unknown-outcome actions.
 - Multi-tenancy, field policy, residency and purpose enforcement pass independent
   assessment.
+- Core is the complete default SIEM and passes ingest, detection, query, incident,
+  response, upgrade and recovery exercises without advanced-profile configuration,
+  specialist policy queues or unmeasured dormant-control overhead.
+- Regulated, Sovereign and Compartmented profiles activate only by explicit
+  tenant/workload policy; their passports, operation intents, signed governance
+  receipts, derived-data inheritance, drift findings and downgrade rules work
+  without widening Core authority or leaking across differently profiled tenants.
+- The PCI DSS v4.0.1 evidence profile is source-pinned and scope-explicit, reports
+  missing/external/unknown controls honestly and cannot claim certification or
+  infer the customer's cardholder-data environment or compliance status.
+- Every active cross-domain write-down has a signed exact release proof; causal
+  impact analysis traces compromised inputs through downstream conclusions; and
+  constrained compute plus process/key-domain isolation pass the declared
+  Sovereign/Compartmented threat model and non-claim review.
 - Normalized security-data export is disabled by default, tenant-authorized,
   policy-filtered, cursor/checkpoint-bound and auditable; OCSF, OTLP, syslog,
   archive/object and message-stream profiles survive interruption, HA and

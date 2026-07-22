@@ -781,8 +781,25 @@ or erase observed use.
 
 Add AI workload detection and optional audited proposal-only assistance; then
 implement privacy policy, field/purpose,
-residency, retention/deletion and compliance workflow passes separately. Split
-performance by endpoint, ingest/storage, query/detection/analyst and cluster;
+residency, retention/deletion and compliance workflow passes separately. After
+those shared controls, implement additive `Core`, `Regulated`, `Sovereign` and
+`Compartmented` assurance profiles. Core remains the complete default SIEM and
+must not require passport authoring, compliance queues, specialist terminology
+or high-assurance query cost. Higher profiles activate per tenant or workload
+through signed configuration and reuse the same authorization, policy, evidence
+and audit foundations.
+
+The Regulated profile adds versioned control-evidence mappings, including an
+optional PCI DSS monitoring-evidence profile with customer/assessor-owned scope
+and no certification claim. Sovereign and Compartmented profiles add compact
+data/environment passports, exact operation intents, signed unanimous-veto
+governance receipts, cross-domain release proofs, causal impact analysis,
+continuous governance-drift handling, constrained compute and real process/key-
+domain isolation. Advanced controls remain dormant and hidden for tenants that
+do not select them; their CPU, memory, storage, latency and operator-workflow
+costs are measured against Core before 1.0.
+
+Then split performance by endpoint, ingest/storage, query/detection/analyst and cluster;
 split verification by fuzz/conformance, formal/concurrency/memory, chaos and
 compatibility/reproducibility. Independent assessment preparation, execution,
 remediation and retest remain separate stops, as do each beta topology,
@@ -818,6 +835,7 @@ not permission to create empty crates prematurely.
 | Identity | `-cbor`, `-cose`, `-jose`, `-oauth`, `-xml`, `-scim`, `-webauthn`, `-identity-federation` | codecs portable; services `std` |
 | Control | `-control`, `-auth`, `-authorization`, `-audit`, `-tenant-id`, `-audit-pseudonym`, `-pki`, `-credential-vault`, `-node-integrity`, `-attestation`, `-opstate`, `-cluster`, `-federation` | portable identity/policy; explicit `std` services |
 | Framework | `-framework-core`, `-framework-package`, `-framework-registry`, `-obligation`, `-regulatory-report`, `-framework-sdk` | core/package/evaluator `no_std + alloc`; registry/tools hosted `std`; private only |
+| Governance assurance | `-assurance-profile`, `-governance-passport`, `-governance-decision`, `-release-proof`, `-impact`, `-compliance-drift` | identities/proofs/decisions `no_std + alloc`; reconciliation and isolated execution hosted `std`; created only as owning milestones arrive |
 | Analyst | `-finding`, `-alert`, `-incident`, `-case`, `-external-link`, `-dashboard`, `-report`, `-scheduled-report`, `-api-model`, `-api-host`, `-sdk`, `-ui-model` | mixed |
 | MSSP and contract monitoring | `-customer`, `-service-contract`, `-sla`, `-meter-core`, `-meter-host`, `-resource-envelope`, `-usage-statement`, `-commercial-link` | identity/meter/contract models `no_std + alloc`; measurement, UI and delivery hosted `std` |
 | AI security | `-ai-telemetry`, `-ai-policy`, `-ai-provenance`, optional `-ai-host`, `-ai-gateway` | telemetry/policy models portable; runtimes isolated hosted `std` |
@@ -880,6 +898,9 @@ Testing is designed with each API, not added after it:
   reconciliation;
 - framework package canonical/conformance/negative corpora, legal-source review,
   historical shadow replay and obligation/deadline time-uncertainty models;
+- Core/Regulated/Sovereign/Compartmented profile-lattice, inactive-control,
+  PCI evidence/non-claim, passport inheritance, operation/decision receipt,
+  release proof, causal impact, drift and isolated-runtime tests;
 - alert/incident/case/report/external-sync state machines and unknown-outcome
   conservation across crash, retry, failover and provider outage;
 - upgrade, rollback, backup, restore, repair, and migration tests;

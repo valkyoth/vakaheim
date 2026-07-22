@@ -32,6 +32,7 @@ The sequence remains:
 | `v0.407.0`–`v0.458.0` | non-authoritative read-only Wasm/response, CACAO 2.0 and OpenC2 2.0 interoperability, action recovery, named ServiceNow action/reconciliation, node measurement/attestation and optional hardware-monotonic-anchor decisions, server integrity, tenant audit/identifier/pseudonym policy, and all-plane single-node tenant lifecycle conformance |
 | `v0.459.0`–`v0.484.1` | expanded state matrix, operational CFT/engine, framework/report/external-sync/export/hunt/content/effectiveness/metric HA, mandatory MSSP hierarchy and unified isolated SOC, customer/contact/contract/SLA administration, trustworthy ingest/storage/CPU/memory/IO/network metering, resource-envelope comparison, consumption statements, external business-system reconciliation and contract-state HA, five-domain-independent scheduler witnessing, cluster acknowledgement/quorum activation, tenant/audit propagation, distributed coverage/reconciliation, routing/proxy trust, node quarantine, SRE/DR/scale, and cluster administration |
 | `v0.485.0`–`v0.520.0` | AI workload security content and optional proposal-only assistance split across authority, registry, provenance, data policy, prompt-injection isolation, grounding, drafting, TEVV, drift, local/external runtime and integration stops, followed by separate privacy-policy, field/purpose, residency, retention/deletion and compliance-workflow stops |
+| `v0.521.0`–`v0.521.12` | mandatory availability but tenant-optional activation of Core/Regulated/Sovereign/Compartmented assurance profiles; PCI DSS monitoring evidence, compact data/environment passports, operation intents, signed governance receipts, cross-domain release proofs, causal impact, drift reconciliation, constrained compute, compartment isolation, manageability and final claim closure |
 | `v0.530.0` | approved-cryptographic-mode admission or explicit rejection |
 | `v0.540.0`–`v0.570.0` | separate endpoint, ingest/storage, query/detection/analyst, and cluster/recovery performance campaigns |
 | `v0.580.0`–`v0.610.0` | separate fuzz/conformance, formal/concurrency/memory, chaos/recovery, and compatibility/reproducibility campaigns |
@@ -130,6 +131,23 @@ architecture:
 - AI workload monitoring and detection are separate from optional assistance;
   assistance is proposal-only, provenance/grounding/TEVV-bound and cannot close
   alerts, declare incidents, determine obligations or dispatch actions;
+- Core is the default complete SIEM profile; Regulated, Sovereign and
+  Compartmented assurance are additive tenant choices whose inactive controls
+  cannot impose specialist workflows, policy noise or unmeasured hot-path cost;
+- the Regulated profile can emit a signed PCI DSS v4.0.1 monitoring-evidence
+  assessment, but Vakaheim never infers cardholder-data scope or claims that a
+  SIEM report certifies the customer or satisfies external controls;
+- higher assurance reuses compact data/environment passport references, exact
+  operation intents and signed unanimous-veto decision receipts rather than
+  cloning a second authorization system or large policy into every event;
+- governed derived data inherits restrictions; every cross-domain write-down
+  needs an exact signed release proof, while causal invalidation identifies
+  downstream facts, findings, incidents, reports, exports, AI artifacts and
+  response decisions affected by compromised inputs;
+- governance drift may stop new movement, deny work, mark stale, quarantine or
+  request approval, but cannot autonomously make legal conclusions or perform
+  destructive remediation; constrained compute and compartmented process/key
+  isolation activate only where the selected profile requires them;
 - MSSP is mandatory: each customer retains separate identity, keys, evidence,
   policy, audit, incident and commercial authority while an explicitly delegated
   provider receives one unified but tenant-preserving SOC queue;

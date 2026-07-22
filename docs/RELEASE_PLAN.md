@@ -86,6 +86,7 @@ replace or renumber it.
 | Wasm, CACAO/OpenC2 interoperability, bound actions, storm/kill controls, unknown outcomes, named ServiceNow actions/sync and recovery | `v0.407.0` through `v0.455.0`, especially `v0.430.1`–`v0.430.3`, `v0.450.2`–`v0.450.4` |
 | Honest node/keystore/rollback assurance, optional attestation and hardware-monotonic closure, signed builds, admission, anti-rollback and runtime quarantine | `v0.20.6`, `v0.44.10`, `v0.456.0`–`v0.457.0`, `v0.460.0`, `v0.465.1`, `v0.483.0`, `v0.483.1` |
 | State CFT/HA including framework/report/export/hunt/content/metric journals, independently witnessed scheduler fence, raw quorum, tenant/MSSP propagation, distributed query, discovery/routing/proxy trust, SRE/DR/scale/admin | `v0.459.0` through `v0.484.1`, especially `v0.465.1`–`v0.482.0` |
+| Mandatory MSSP hierarchy, unified isolated SOC workflow, customer security profiles, contracts/entitlements, contacts/escalation, SLA calendars, trustworthy usage/resource metering, rating, billing, invoice/accounting reconciliation and customer/provider portals | `v0.474.2`–`v0.474.27` |
 | AI workload monitoring/detection and optional proposal-only governed assistance | `v0.20.14`, `v0.30.5`, `v0.485.0`–`v0.485.14` |
 | Regulated cryptographic-mode claims require an applicable validated boundary or explicit rejection | `v0.530.0` |
 | Every optional 1.0 capability has a binding decision and implementation-or-non-goal closure | `v0.100.1`–`v0.100.2`, reserved closures, audited at `v0.730.0` |
@@ -109,8 +110,9 @@ stops must all pass before 1.0.
 | Air-gap-safe data ownership and optional portability | Disabled-by-default normalized export, subscriptions, OCSF/OTLP/syslog/archive/stream profiles, re-import and HA at `v0.343.0`–`v0.343.6` and `v0.468.3`; internal-only operation remains complete |
 | SOC operational measurement | Alert quality/workload and incident/corrective-action metrics with governed dashboards/exports at `v0.406.0`–`v0.406.3` |
 | AI-era monitoring and safely bounded assistance | AI workload telemetry/detection plus proposal-only assistance, provenance, prompt-injection isolation, grounding, TEVV, drift and local/external execution boundaries at `v0.20.14`, `v0.30.5` and `v0.485.0`–`v0.485.14`; autonomous authority is excluded |
-| Conditional advanced scope cannot disappear | External query-in-place closes at `v0.101.3`, DSPM/EASM at `v0.298.6`, passive OT/ICS at `v0.318.6`, MSSP tenancy at `v0.474.6`, and named national NIS2 profiles at `v0.360.15`; each is implemented or a tested explicit 1.0 non-goal |
-| Production assurance across every admitted plane | State-specific HA at `v0.459.0`–`v0.474.6`; performance/fuzz/formal/chaos/compatibility at `v0.540.0`–`v0.610.0`; independent assessment, betas and exact-candidate qualification at `v0.620.0`–`v1.0.0-rc.N` |
+| Mandatory managed-security service | Hierarchy and unified isolated SOC work at `v0.474.2`–`v0.474.6`; customer profiles, commercial service metadata, usage/resource metering, rating, billing, portals, HA and independent closure at `v0.474.7`–`v0.474.27` |
+| Conditional advanced scope cannot disappear | External query-in-place closes at `v0.101.3`, DSPM/EASM at `v0.298.6`, passive OT/ICS at `v0.318.6`, and named national NIS2 profiles at `v0.360.15`; each is implemented or a tested explicit 1.0 non-goal |
+| Production assurance across every admitted plane | State-specific HA at `v0.459.0`–`v0.474.27`; performance/fuzz/formal/chaos/compatibility at `v0.540.0`–`v0.610.0`; independent assessment, betas and exact-candidate qualification at `v0.620.0`–`v1.0.0-rc.N` |
 
 ## Provider Claim Admission
 
@@ -181,6 +183,7 @@ blind effect retries.
 | Corrective-action reminders and effectiveness windows | `v0.375.2` |
 | Scheduled queries, reports and governed delivery | `v0.402.0` |
 | Export subscriptions and reconciliation | `v0.343.1`, `v0.468.3` |
+| Usage aggregation, forecasts, billing-period close, invoice delivery and accounting reconciliation | `v0.474.19`, `v0.474.21`–`v0.474.25` |
 | Playbook waits and delayed compensation | `v0.430.0`; effects continue through later action ledgers |
 
 The owning milestone fails if it creates a private persistent scheduler or omits
@@ -255,7 +258,6 @@ activation is tenant-optional; implementation cannot be silently skipped.
 | External data-lake query-in-place | Decide at `v0.100.2`; if admitted implement `v0.101.0`–`v0.101.2`; close at `v0.101.3` |
 | DSPM/data-security monitoring and external attack-surface management | Decide at `v0.100.2`; if admitted implement `v0.298.1`–`v0.298.5`; close at `v0.298.6` |
 | OT/ICS monitoring | Decide at `v0.100.2`; if admitted implement passive-only `v0.318.0`–`v0.318.5`; close at `v0.318.6`; automatic OT response remains a 1.0 non-goal |
-| MSSP hierarchical tenancy | Decide at `v0.100.2`; if admitted implement `v0.474.2`–`v0.474.5`; close at `v0.474.6` |
 | Privileged/OS-backed runtime measurement | Decide at `v0.456.0`; if admitted implement `v0.456.2`; close at `v0.456.5` |
 | Hardware measured boot and remote attestation | Decide at `v0.456.0`; if admitted implement `v0.456.3`–`v0.456.4`; close at `v0.456.5` |
 | Hardware/OS monotonic anti-replay fence anchor | Decide per platform at `v0.456.0`; if admitted implement counter evidence/reset handling in `v0.456.2`–`v0.456.3`; close at `v0.456.5`; rejection retains mandatory `ExternalWitnessed`/`Unverifiable` behavior |
@@ -3609,7 +3611,7 @@ Deliverables:
 
 - signed implement-or-non-goal decisions for external data-lake query-in-place,
   OT/ICS monitoring, DSPM/data-security monitoring, external attack-surface
-  management and MSSP hierarchical tenancy;
+  management;
 - named national NIS2 profile decision with jurisdiction/legal-review ownership;
 - per-option threat, privacy, safety, protocol/format, no-third-party feasibility,
   operations, performance and support analysis;
@@ -3624,6 +3626,11 @@ Verification:
 Exit criteria: all extended-scope choices are executable plans or explicit
 tested 1.0 non-goals. `v0.100.2 implementation stop reached. Run pentest for this
 exact commit.`
+
+MSSP operation is mandatory 1.0 scope and is deliberately absent from this
+option gate. Its customer isolation, managed-SOC, commercial metadata, metering
+and billing series at `v0.474.2`–`v0.474.27` may not be rejected or converted
+into a non-goal.
 
 ### v0.101.0 — External Data-Lake Catalog And Snapshot Contract
 
@@ -10890,8 +10897,9 @@ Deliverables:
   incident graphs, framework activations/bindings, assessments, obligations,
   report/submission/external-sync journals, export subscriptions/cursors,
   hunts/collaboration, content rollout/effectiveness/debt, SOC metric revisions,
-  source-onboarding state, playbooks/actions/approvals, live-query leases and
-  saved queries;
+  source-onboarding state, MSSP customer/contact/contract/SLA state, usage meters/
+  aggregates, rate plans, billing subledger, invoices/disputes/accounting export,
+  playbooks/actions/approvals, live-query leases and saved queries;
 - human sessions/WebAuthn credentials/revocations/elevation, notification
   outbox/delivery, acquisition/custody, backfill/reprocessing, API idempotency,
   audit records and audit cursors;
@@ -11683,7 +11691,7 @@ reached. Run pentest for this exact commit.`
 
 ### v0.474.2 — MSSP Tenant Hierarchy And Delegated Authority Model
 
-Status: conditional on admission at `v0.100.2`
+Status: planned; mandatory for 1.0
 
 Goal: support managed-security hierarchy without weakening tenant isolation or
 making a parent an implicit data owner.
@@ -11709,7 +11717,7 @@ commit.`
 
 ### v0.474.3 — Cross-Customer SOC Queue And Workflow Isolation
 
-Status: conditional on admission at `v0.100.2`
+Status: planned; mandatory for 1.0
 
 Goal: let authorized managed analysts work across customers without combining
 evidence, metrics or incidents.
@@ -11734,7 +11742,7 @@ commit.`
 
 ### v0.474.4 — Shared Content With Customer-Specific Policy
 
-Status: conditional on admission at `v0.100.2`
+Status: planned; mandatory for 1.0
 
 Goal: distribute provider-managed content without sharing customer evidence or
 silently overriding local policy.
@@ -11758,7 +11766,7 @@ not. `v0.474.4 implementation stop reached. Run pentest for this exact commit.`
 
 ### v0.474.5 — MSSP Hierarchy HA And Lifecycle Propagation
 
-Status: conditional on admission at `v0.100.2`
+Status: planned; mandatory for 1.0
 
 Goal: replicate delegation and customer lifecycle without stale cross-customer
 authority during failure.
@@ -11779,27 +11787,630 @@ Verification:
 Exit criteria: failure cannot resurrect provider access or cross-customer state.
 `v0.474.5 implementation stop reached. Run pentest for this exact commit.`
 
-### v0.474.6 — MSSP Scope Closure
+### v0.474.6 — MSSP Isolation And Unified SOC Integration Gate
 
-Status: conditional on `v0.100.2`
+Status: planned; mandatory for 1.0
 
-Goal: close hierarchical managed-security support before federation expands.
+Goal: integrate mandatory hierarchical managed-security isolation before adding
+commercial customer and billing state.
 
 Deliverables:
 
-- admitted integration of `v0.474.2`–`v0.474.5`, or enforced rejection of
-  hierarchy/delegation APIs/config/UI;
+- integrated hierarchy, delegated authority, unified isolated queue, shared-
+  content policy and distributed revocation from `v0.474.2`–`v0.474.5`;
 - exact provider/customer responsibility and support model;
-- privacy, residency, audit, incident and exit/portability documentation.
+- privacy, residency, audit, incident and exit/portability documentation;
+- explicit dependency gate for every later customer-profile, metering and
+  billing milestone in this series.
 
 Verification:
 
 - full provider compromise/customer revocation/offboarding tabletop;
-- rejection-path and implied-MSSP claim scans;
+- cross-customer SOC queue, evidence, query, export and action isolation;
 - independent multi-tenant security assessment and exact-commit pentest.
 
-Exit criteria: MSSP operation is demonstrably isolated or an explicit 1.0 non-
-goal. `v0.474.6 implementation stop reached. Run pentest for this exact commit.`
+Exit criteria: managed SOC operation is demonstrably isolated and cannot be
+disabled as a substitute for completing mandatory 1.0 scope. `v0.474.6
+implementation stop reached. Run pentest for this exact commit.`
+
+### v0.474.7 — MSSP Customer Security Account And Legal Profile
+
+Status: planned; mandatory for 1.0
+
+Goal: represent the minimum customer identity and commercial context needed to
+operate security services without turning Vakaheim into a general CRM.
+
+Deliverables:
+
+- immutable internal customer-account identity distinct from tenant IDs, display
+  names and reassignable external CRM/accounting references;
+- legal entity, organization number, tax-reference classification, jurisdiction,
+  controller/processor role, preferred language, time zone and service status;
+- one-customer-to-many-tenant relationship with effective-dated ownership and
+  transfer history;
+- versioned approvals, field provenance, minimization, retention and residency;
+  names or external references grant no authority.
+
+Verification:
+
+- duplicate/reused external IDs, rename, merger/split/transfer and deleted account;
+- customer/tenant confusion, malicious profile fields and unauthorized changes;
+- privacy, authorization, migration and customer-directory pentest.
+
+Exit criteria: every managed tenant belongs to one explicit effective customer
+account without making business identifiers security principals. `v0.474.7
+implementation stop reached. Run pentest for this exact commit.`
+
+### v0.474.8 — Customer Contact Role And Escalation Directory
+
+Status: planned; mandatory for 1.0
+
+Goal: maintain verified operational contacts and escalation paths independently
+from login identity and incident authority.
+
+Deliverables:
+
+- security, technical, incident, privacy, executive, billing and emergency/on-
+  call contact roles with effective intervals and customer approval;
+- ordered escalation paths, time-zone schedules, approved communication channels,
+  language and fallback/unreachable behavior;
+- verified destination state, review/expiry reminders and immutable change audit;
+- contact records remain minimized/encrypted and cannot mint sessions,
+  capabilities or evidence access.
+
+Verification:
+
+- stale/recycled address or number, contact removal during incident, schedule gap,
+  spoofed approval, duplicate role and escalation loop;
+- wrong-customer notification and contact-directory enumeration attacks;
+- privacy, social-engineering and emergency-escalation tabletop/pentest.
+
+Exit criteria: operators can reach the right authorized customer role without
+confusing a contact destination with product authority. `v0.474.8 implementation
+stop reached. Run pentest for this exact commit.`
+
+### v0.474.9 — Managed Service Catalog Contract And Entitlement Model
+
+Status: planned; mandatory for 1.0
+
+Goal: bind purchased service scope and technical entitlements to an immutable,
+effective-dated contract epoch.
+
+Deliverables:
+
+- service plans/tiers, subscribed modules, support hours, included limits,
+  exclusions, retention, regions, source classes and response-authority bounds;
+- contract, statement-of-work, data-processing and purchase-order references
+  without requiring Vakaheim to store full external commercial documents;
+- amendment, renewal, suspension, expiry and supersession lifecycle with
+  customer/provider approvals and deterministic precedence;
+- entitlement evaluation separated from authorization and safety: overage or
+  expiry cannot silently discard evidence or grant unavailable capability.
+
+Verification:
+
+- backdated amendment, overlapping contracts, stale cache, downgrade during an
+  incident, unknown tier and customer/provider disagreement;
+- entitlement bypass, cross-customer contract substitution and unsafe quota stop;
+- contract-state model, migration and commercial-boundary pentest.
+
+Exit criteria: each enabled managed service and limit is attributable to one
+approved contract epoch while security failure remains visible. `v0.474.9
+implementation stop reached. Run pentest for this exact commit.`
+
+### v0.474.10 — Customer SLA OLA Calendar And Measurement Semantics
+
+Status: planned; mandatory for 1.0
+
+Goal: calculate customer SLAs and internal operating-level targets reproducibly
+without confusing them with regulatory deadlines.
+
+Deliverables:
+
+- versioned severity, acknowledgement, triage, response, communication and
+  resolution targets bound to the applicable service-contract epoch;
+- business-hours/24x7 calendars, time zones, holidays, maintenance, approved
+  pause/wait reasons, exclusions and escalation rules;
+- canonical start/stop timestamps, `TimeTrust`, uncertainty, censoring and breach
+  semantics with incident/alert/customer links;
+- immutable SLA result and explanation; later contract changes cannot rewrite a
+  historical result, and regulatory obligations remain independent.
+
+Verification:
+
+- daylight-saving/time-zone/holiday edges, uncertain clock, severity change,
+  reopen/merge/split, customer-wait pause and outage;
+- backdated calendar/contract, target manipulation and SLA/legal-deadline confusion;
+- model-based clock tests and independent service-reporting review/pentest.
+
+Exit criteria: every SLA result can be recomputed from immutable inputs and
+cannot move or suppress a legal obligation. `v0.474.10 implementation stop
+reached. Run pentest for this exact commit.`
+
+### v0.474.11 — Usage Meter Identity Unit And Integrity Contract
+
+Status: planned; mandatory for 1.0
+
+Goal: define trustworthy measurements before any quota, charge or customer
+statement depends on them.
+
+Deliverables:
+
+- meter identity binding provider, customer, tenant, service, resource, unit,
+  interval, source, measurement method, schema and aggregation epoch;
+- canonical units, raw observations, monotonic counters, reset/wrap semantics,
+  deduplication identities, confidence and `Exact`/`Estimated`/`Unavailable` state;
+- signed append-only observations and correction records; original values are
+  never edited, and operational, allocatable and billable quantities are distinct;
+- bounded cardinality, retention, clock and late-arrival rules plus reconciliation
+  from source observations to aggregates.
+
+Verification:
+
+- duplicate/reordered/late record, counter reset/wrap, clock change, forged meter,
+  wrong tenant/unit/epoch and partial observation interval;
+- truncation, overflow, rounding and cross-customer meter inference;
+- conservation/property tests and independent metering design pentest.
+
+Exit criteria: every reported or charged quantity has one verifiable meter,
+method, unit and correction lineage. `v0.474.11 implementation stop reached. Run
+pentest for this exact commit.`
+
+### v0.474.12 — Ingest Processing And Transfer Volume Metering
+
+Status: planned; mandatory for 1.0
+
+Goal: measure customer data entering and leaving each security-data boundary
+without conflating wire, logical and retained size.
+
+Deliverables:
+
+- per-source/customer accepted wire bytes/events, decoded logical bytes, rejected,
+  quarantined, duplicate, backfill/reprocess and impairment quantities;
+- normalized fact, raw-capsule and approved export/egress volumes with compression,
+  batching, encryption and protocol-overhead treatment stated explicitly;
+- source/session/acknowledgement linkage and contract-selected billable unit;
+- daily/period totals, peaks and coverage quality without charging silently lost
+  or unmeasured input.
+
+Verification:
+
+- compressed/encrypted/batched inputs, duplicate resend, partial decode, retry,
+  backfill, rejection and protocol-overhead boundary cases;
+- cross-tenant attribution, counter loss, failover duplicate and integer overflow;
+- source-to-invoice reconciliation and sustained-ingest metering pentest.
+
+Exit criteria: ingest and transfer statements distinguish every size/count basis
+and reconcile with acknowledgement evidence. `v0.474.12 implementation stop
+reached. Run pentest for this exact commit.`
+
+### v0.474.13 — Retained Data Index Backup And Hold Metering
+
+Status: planned; mandatory for 1.0
+
+Goal: measure customer storage consumption across the complete lifecycle rather
+than reporting only visible hot facts.
+
+Deliverables:
+
+- logical and physical byte-time observations for hot facts, raw evidence,
+  indexes, cold data, quarantine, spill, backup and replica classes;
+- compression/deduplication, replication, erasure/copy count, retention, legal
+  hold, snapshot pin and delayed-deletion treatment;
+- time-weighted byte-hours/byte-days, period average, peak and class/region totals;
+- billable storage selection fixed by contract/rate epoch; shared or repair
+  overhead is never charged implicitly.
+
+Verification:
+
+- compaction, reindex, backup overlap, restore, replica movement, hold/release,
+  retention expiry, crypto-shred and delayed physical reclamation;
+- dedup side channels, cross-customer object/reference and double-billing attacks;
+- storage-manifest reconciliation and capacity/metering pentest.
+
+Exit criteria: customer storage usage is complete, time-bound and explicit about
+logical versus physical consumption. `v0.474.13 implementation stop reached. Run
+pentest for this exact commit.`
+
+### v0.474.14 — Customer CPU Core-Time Attribution
+
+Status: planned; mandatory for 1.0
+
+Goal: attribute CPU consumption honestly across supported hosts, async runtimes
+and shared workers and derive reproducible customer averages.
+
+Deliverables:
+
+- customer/workload CPU core-time, covered wall capacity, reserved shares and
+  queue/wait versus executing time;
+- per-job/process/thread/cgroup/container, runtime-work-scope or OS-equivalent
+  accounting adapters with counter provenance and platform support matrix;
+- average CPU cores/utilization derived from attributable core-time divided by
+  covered wall capacity, never from unrelated whole-host utilization;
+- `Exact`/`Estimated`/`Unavailable` quality, confidence/error bounds and an
+  unattributed/shared-overhead bucket when precise ownership is impossible.
+
+Verification:
+
+- short task between samples, async work migration, shared thread pool, restart,
+  counter wrap, clock change, cgroup/container movement and kernel/API loss;
+- tenant-triggered amplification, attribution spoofing and cross-customer leakage;
+- comparison with independent OS CPU measurements and CPU-metering pentest.
+
+Exit criteria: customer CPU core-time and average utilization are reproducible
+within stated coverage/error bounds, and unsupported attribution is not fabricated.
+`v0.474.14 implementation stop reached. Run pentest for this exact commit.`
+
+### v0.474.15 — Customer Memory Byte-Time And Peak Attribution
+
+Status: planned; mandatory for 1.0
+
+Goal: measure customer memory consumption inside dedicated and shared processes
+without relying on misleading point-in-time host samples.
+
+Deliverables:
+
+- tenant-aware allocation/reservation scopes for shared runtimes plus process/
+  cgroup/container or OS-equivalent resident-memory adapters;
+- allocated and resident byte-time, time-weighted average, peak and approved
+  percentile summaries with sampling/allocator coverage;
+- cache, decompression, spill buffer, compiled plan, detection state and shared-
+  allocator overhead classification;
+- `Exact`/`Estimated`/`Unavailable` quality, confidence/error bounds and explicit
+  untracked native/OS allocation pools.
+
+Verification:
+
+- allocate/free burst, leak, task migration, shared cache, allocator reuse,
+  process restart, sampling gap and native/FFI allocation where admitted;
+- tenant tag loss/spoof, cache probing and cross-customer memory inference;
+- allocator totals versus resident-set/cgroup references and memory pentest.
+
+Exit criteria: average and peak customer memory have attributable byte-time and
+coverage semantics; untracked memory remains explicit. `v0.474.15 implementation
+stop reached. Run pentest for this exact commit.`
+
+### v0.474.16 — Customer IO Network And Accelerator Attribution
+
+Status: planned; mandatory for 1.0
+
+Goal: attribute non-CPU resource consumption without confusing logical work,
+physical device traffic and shared platform overhead.
+
+Deliverables:
+
+- customer/workload read/write bytes/operations, durable-sync work, network
+  ingress/egress bytes and admitted accelerator device/time/memory observations;
+- logical versus physical, cached, replicated, repair, encrypted/compressed and
+  provider-control traffic classifications;
+- per-device/socket/job/cgroup/runtime-scope or OS-equivalent adapters and
+  `Exact`/`Estimated`/`Unavailable` coverage;
+- shared queues/batches use explicit allocation or remain unattributed.
+
+Verification:
+
+- cache hit/miss, batch mixing, replication/repair, retry, partial transfer,
+  device migration, network offload and accelerator sharing/reset;
+- traffic amplification, attribution spoofing and destination/customer confusion;
+- independent IO/network/device-counter comparison and attribution pentest.
+
+Exit criteria: attributed IO/network/accelerator usage states its physical/logical
+basis and never absorbs shared work silently. `v0.474.16 implementation stop
+reached. Run pentest for this exact commit.`
+
+### v0.474.17 — Query Detection Hunt Connector And Automation Attribution
+
+Status: planned; mandatory for 1.0
+
+Goal: connect resource use to the customer activity that caused it without
+exposing evidence or sensitive query contents in commercial records.
+
+Deliverables:
+
+- workload identity for ingest/parser, connector, query, detection, risk,
+  intelligence, hunt, report/export, content-validation and response execution;
+- attributed CPU/memory/IO/network observations, queue/wait time, success/failure/
+  cancellation and cache/shared-work treatment;
+- privacy-safe activity class and digest references instead of raw evidence,
+  query text, secrets or response payloads in the billing domain;
+- policy for background/provider-initiated work, retries, impairment and customer-
+  requested reprocessing.
+
+Verification:
+
+- cancelled/failed/denied/cached work, fan-out, retry storm, recurring job,
+  provider maintenance and multi-tenant shared computation;
+- workload-ID substitution and commercial-record evidence leakage;
+- execution-to-meter trace reconciliation and attribution pentest.
+
+Exit criteria: resource consumption reaches one explainable activity class and
+customer or remains explicitly shared/unattributed. `v0.474.17 implementation
+stop reached. Run pentest for this exact commit.`
+
+### v0.474.18 — Shared Platform Overhead And Cost Allocation Policy
+
+Status: planned; mandatory for 1.0
+
+Goal: represent provider overhead and reserved capacity without hiding it inside
+customer measurements or enabling cross-customer inference.
+
+Deliverables:
+
+- separate reserved, consumed, shared, idle, redundancy, repair, compaction,
+  control, audit, observability and security-overhead pools;
+- versioned allocation policies such as unallocated, direct, reserved-share or
+  approved proportional allocation with deterministic rounding;
+- provider cost views distinct from customer billable quantities; an allocation
+  becomes chargeable only through an explicit contract/rate item;
+- minimum-cohort/redaction rules for portfolio totals and allocation explanations.
+
+Verification:
+
+- zero/one/noisy customer, scale up/down, failover reserve, repair spike, idle
+  capacity and allocation-policy change;
+- cost shifting, rounding drift, cross-customer inference and hidden-overhead charge;
+- finance/operations reproducibility review and allocation pentest.
+
+Exit criteria: provider overhead is visible and explainable without corrupting
+customer usage truth. `v0.474.18 implementation stop reached. Run pentest for
+this exact commit.`
+
+### v0.474.19 — Usage Aggregation Budget Forecast And Overage Controls
+
+Status: planned; mandatory for 1.0
+
+Goal: turn trustworthy observations into operational usage controls before
+pricing and invoicing consume them.
+
+Deliverables:
+
+- hourly/daily/monthly and billing-period aggregates with UTC identity and
+  customer-time-zone presentation;
+- budgets, included allowance, soft/hard thresholds, forecast, anomaly and
+  customer/provider notification with cooldown and acknowledgement;
+- late-data/correction windows, reconciliation state and coverage-quality display;
+- safe overage behavior: evidence is never silently discarded, and any throttle,
+  degradation or approval requirement emits explicit impairment and audit.
+
+Verification:
+
+- month/time-zone boundary, leap day, late correction, missing meter, forecast
+  cold start, notification failure and repeated threshold crossing;
+- quota bypass, unsafe hard stop, alert storm and cross-customer aggregate leakage;
+- aggregate/source reconciliation and budget-control pentest.
+
+Exit criteria: budgets and forecasts are reproducible, coverage-aware and cannot
+silently weaken security collection. `v0.474.19 implementation stop reached. Run
+pentest for this exact commit.`
+
+### v0.474.20 — Rate Plan Currency Rounding And Usage Rating Engine
+
+Status: planned; mandatory for 1.0
+
+Goal: convert approved usage into deterministic charges without floating-point
+money or retroactive price mutation.
+
+Deliverables:
+
+- immutable effective-dated rate plans for flat, included, committed, tiered,
+  graduated, overage and one-time items linked to service entitlements;
+- currency/minor-unit and checked fixed-point arithmetic, per-line rounding,
+  minimum/maximum/discount rules and explicit unit conversions;
+- provider catalog plus approved customer overrides and amendment ancestry;
+- dry-run/preview and historical replay using the exact meter, contract and rate
+  digests effective during the charged interval.
+
+Verification:
+
+- tier boundaries, negative/overflow/extreme quantities, currency exponent,
+  rounding accumulation, overlapping/backdated rate and mid-period amendment;
+- unauthorized discount/rate substitution and cross-customer price leakage;
+- independent rating vectors, property tests and finance/security pentest.
+
+Exit criteria: the same immutable inputs always produce identical line-item
+charges with no binary floating-point dependency. `v0.474.20 implementation
+stop reached. Run pentest for this exact commit.`
+
+### v0.474.21 — Billing Period Close And Immutable Charge Subledger
+
+Status: planned; mandatory for 1.0
+
+Goal: preserve rated usage and commercial adjustments as an auditable billing
+subledger before generating invoices.
+
+Deliverables:
+
+- billing-account/period lifecycle, usage snapshot commitment and close/reopen
+  authority with one canonical period/time-zone boundary;
+- immutable charge, allowance, discount, adjustment, credit and debit records
+  linked to meter aggregate, entitlement, rate and approval digests;
+- idempotent posting keys, balanced commercial totals and correction-by-new-entry;
+- separation from the general ledger: Vakaheim owns the security-service billing
+  subledger and exports approved results to accounting.
+
+Verification:
+
+- concurrent close, late meter, duplicate posting, reopen/correct/reclose,
+  contract transfer, currency mismatch and interrupted period processing;
+- record edit/delete, approval bypass and ledger-sequence rollback;
+- full meter-to-subledger reconciliation and billing-ledger pentest.
+
+Exit criteria: every charge is immutable, attributable and correctable without
+rewriting history. `v0.474.21 implementation stop reached. Run pentest for this
+exact commit.`
+
+### v0.474.22 — Invoice Credit Note And Settlement Reference Lifecycle
+
+Status: planned; mandatory for 1.0
+
+Goal: issue customer billing documents and track settlement outcomes without
+handling payment cards or becoming a payment processor.
+
+Deliverables:
+
+- draft/review/approve/issue/deliver/void lifecycle, unique legal-entity-scoped
+  numbering and signed invoice payload/document digest;
+- line items, currency, due date, purchase-order, billing/contact/address and
+  approved tax-code/rate/result metadata with explicit tax-compliance limits;
+- credit-note/debit-note ancestry and partial/complete settlement, write-off and
+  dispute references imported from authorized accounting/payment systems;
+- original issued documents are immutable; correction creates a linked document.
+
+Verification:
+
+- duplicate/gapped number, concurrent approval, post-issue edit, wrong customer/
+  currency/address/tax metadata, failed delivery and replayed settlement;
+- forged payment reference, unauthorized credit/void and document leakage;
+- invoice arithmetic/render/reconciliation review and commercial-data pentest.
+
+Exit criteria: Vakaheim can issue and correct auditable invoices while direct
+payment-rail/card processing and automatic tax-compliance claims remain non-goals.
+`v0.474.22 implementation stop reached. Run pentest for this exact commit.`
+
+### v0.474.23 — Accounting Export Delivery And Reconciliation
+
+Status: planned; mandatory for 1.0
+
+Goal: exchange approved billing records with accounting systems without making
+external availability authoritative over the internal subledger.
+
+Deliverables:
+
+- signed versioned customer, invoice, credit, settlement and journal-export
+  envelopes plus bounded file/API delivery profiles;
+- durable cursor/outbox, idempotency key, receipt, retry and `UnknownOutcome`
+  reconciliation using the ordinary effect-handoff contract;
+- explicit field authority, external ID mapping and conflict/correction journal;
+- provider-neutral conformance only; every named accounting system requires its
+  own future provider-admission milestone before a support claim.
+
+Verification:
+
+- timeout before/after external commit, duplicate/reorder, partial batch,
+  external edit/delete, stale mapping, credential loss and prolonged outage;
+- confused deputy, wrong customer/legal entity and commercial-data exfiltration;
+- offline file round trip, API simulator and reconciliation pentest.
+
+Exit criteria: internal billing remains complete during external outage, and
+every export reaches confirmed or explicit unknown/conflict state. `v0.474.23
+implementation stop reached. Run pentest for this exact commit.`
+
+### v0.474.24 — Customer Usage Billing SLA And Provider Portfolio UI
+
+Status: planned; mandatory for 1.0
+
+Goal: give customers transparent self-service views and the SOC/provider a
+unified portfolio without crossing customer evidence or commercial boundaries.
+
+Deliverables:
+
+- customer-scoped current/period ingest, retained data, export, CPU average/core-
+  time, memory average/peak/byte-time, IO/network, coverage and quality views;
+- contract/entitlement, allowance/budget/forecast/overage, SLA result, invoice,
+  credit, dispute and accounting-delivery views with explanations;
+- provider portfolio totals, capacity/cost/margin indicators and drill-down only
+  through explicit customer capability; minimum-cohort/redacted comparisons;
+- accessible API/UI exports bind snapshot, meter/rate epoch and authorization.
+
+Verification:
+
+- stale session, customer switch, shared browser/cache, export, sort/filter and
+  aggregate side channels;
+- meter correction, invoice replacement, SLA dispute and missing-quality display;
+- customer/provider usability, accessibility and UI/API isolation pentest.
+
+Exit criteria: customers can verify what they consumed and were charged while a
+unified provider view reveals no unauthorized customer data. `v0.474.24
+implementation stop reached. Run pentest for this exact commit.`
+
+### v0.474.25 — MSSP Metering Billing And Commercial State HA
+
+Status: planned; mandatory for 1.0
+
+Goal: preserve meter, contract, SLA and billing truth across node/region failure
+without double charging or losing corrections.
+
+Deliverables:
+
+- state-class adapters over `v0.465.3` for customer profiles, contacts,
+  entitlements, SLA calendars, meter observations/aggregates, rate plans,
+  subledger, invoices, disputes and accounting-delivery journals;
+- partition/fencing/idempotency, snapshot/compaction, watch, backup/restore,
+  migration and explicit RPO/RTO per class;
+- aggregation/period-close ownership and failover reconciliation preventing
+  duplicate/missing usage or charge posts;
+- customer lifecycle/crypto-shred/retention propagation and independent audit
+  references through failover.
+
+Verification:
+
+- leader/owner loss at observation, aggregate, rate, close, invoice, credit and
+  export boundaries; region partition, stale replica and old snapshot restore;
+- duplicate meter/post/invoice, missed correction and resurrected customer data;
+- deterministic failover model, chaos campaign and billing-HA pentest.
+
+Exit criteria: failover preserves exact commercial history and cannot create or
+erase a charge. `v0.474.25 implementation stop reached. Run pentest for this
+exact commit.`
+
+### v0.474.26 — Commercial Data Privacy Separation Of Duties And Fraud Controls
+
+Status: planned; mandatory for 1.0
+
+Goal: protect customer/contact/billing data and privileged commercial operations
+as a distinct security boundary.
+
+Deliverables:
+
+- separate key/access domains and field policy for commercial profiles, contacts,
+  contracts, rates, invoices and settlement references versus evidence and vault;
+- least privilege and separation of duties for contract/rate change, period
+  close, invoice approval, credit/void, settlement and accounting export;
+- dual control/step-up for high-impact operations, reason/evidence attachment,
+  immutable audit and anomaly/fraud indicators;
+- subject request, correction, retention, legal hold, export and deletion rules
+  that preserve required financial records without retaining excess security data.
+
+Verification:
+
+- colluding/compromised provider roles, self-approved discount/credit, bank/
+  settlement-reference change, invoice redirection and meter tampering;
+- cross-domain key/capability confusion, support-bundle leakage and deletion clash;
+- privacy/finance threat model, fraud tabletop and independent commercial pentest.
+
+Exit criteria: no single ordinary administrator can alter measurement, price and
+payment outcome undetected, and commercial data cannot unlock security evidence.
+`v0.474.26 implementation stop reached. Run pentest for this exact commit.`
+
+### v0.474.27 — Mandatory MSSP Production And Billing Closure
+
+Status: planned; mandatory for 1.0
+
+Goal: close the complete managed-security service as a production requirement
+before federation and final release campaigns proceed.
+
+Deliverables:
+
+- integrated `v0.474.2`–`v0.474.26` hierarchy, isolated SOC, customer profile,
+  contract/SLA, metering, resource attribution, rating, billing, UI and HA proof;
+- documented responsibility model, supported measurement quality/platforms,
+  direct/shared cost treatment, invoice/tax/payment limitations and support model;
+- meter-to-aggregate-to-rate-to-subledger-to-invoice-to-accounting trace package;
+- customer onboarding, service change, incident escalation, dispute, transfer,
+  offboarding, export and destruction operating manuals.
+
+Verification:
+
+- multi-customer production-scale month/period simulation with ingest, storage,
+  CPU/memory, queries, detections, incidents, SLA, corrections and invoices;
+- provider compromise, customer revoke/transfer/offboard, noisy neighbor, meter/
+  rate tamper, failover, restore and accounting outage campaigns;
+- independent metering accuracy, billing, privacy, tenant-isolation and exact-
+  commit security assessment with no critical/high finding.
+
+Exit criteria: Vakaheim provides a unified managed SOC with isolated customer
+spaces and reproducible usage/billing; MSSP support cannot be deferred beyond
+1.0. `v0.474.27 implementation stop reached. Run pentest for this exact commit.`
 
 ### v0.475.0 — Federated Query
 
@@ -12775,6 +13386,8 @@ Deliverables:
 - source/relay/ingest throughput, latency, burst reserve and backpressure across
   logs, traces, metrics, profiles, AI telemetry and named providers;
 - WAL/segment/index/raw/cold/retention/compaction/scrub/backup capacity results;
+- exact customer ingest/storage meter overhead, accuracy, cardinality and
+  reconciliation results under ordinary and failover load;
 - exact reference systems, data distributions, schemas, encryption and commits.
 
 Verification:
@@ -12803,6 +13416,8 @@ Deliverables:
   generation bounds;
 - analyst/API/ServiceNow/export reconciliation, SOC metric and optional local-AI
   concurrency, cancellation, fairness and worst-case cost results.
+- unified MSSP queue, customer/provider usage portal, SLA calculation, usage
+  aggregation, rating, period close and invoice-generation capacity results.
 
 Verification:
 
@@ -12828,6 +13443,8 @@ Deliverables:
 - scheduler/state/query failover and backup/restore/repair/reindex RPO/RTO;
 - framework/obligation/report/submission/external-sync/export/hunt/content/metric
   failover RPO/RTO and duplicate-effect/deadline invariants;
+- MSSP hierarchy/customer lifecycle plus meter/aggregate/rate/subledger/invoice/
+  accounting-delivery failover RPO/RTO and no-duplicate-charge invariants;
 - topology, hardware, placement, tenant, workload and fault schedule evidence.
 
 Verification:
@@ -12853,6 +13470,8 @@ Deliverables:
   submission template fuzz campaigns;
 - OCSF/Sigma/ATT&CK/OpenTelemetry/industrial protocol/CACAO/OpenC2/content/export
   and AI telemetry format fuzz campaigns;
+- customer/contact/contract/SLA, meter/rate, billing-ledger, invoice and
+  accounting-envelope format fuzz campaigns;
 - normative positive/negative conformance and differential/metamorphic corpora;
 - coverage, sanitizer-equivalent instrumentation and residual gap inventory.
 
@@ -12878,7 +13497,7 @@ Deliverables:
 - alert/incident/promotion, framework composition/obligation clocks and report/
   external-sync unknown-outcome state models;
 - hunt/promotion, content rollout/effectiveness, export cursor/outcome and MSSP
-  delegated-authority state models;
+  delegated-authority, meter aggregation, period close and billing-ledger models;
 - Loom/first-party deterministic schedules for admitted concurrency contracts;
 - Miri, unsafe inventory, allocator-failure and architecture-width evidence.
 
@@ -12912,7 +13531,8 @@ Verification:
 - faults at every alert promotion, package activation/evaluation/migration,
   obligation transition, report submission and ServiceNow sync boundary;
 - faults at source activation, content update/validation, hunt promotion, export
-  select/send/checkpoint, AI provider/local runtime and MSSP delegation boundaries;
+  select/send/checkpoint, AI provider/local runtime, MSSP delegation, meter
+  aggregation, rate activation, period close, invoice and accounting boundaries;
 - stale/partial restore, corrupt backup, uncertain clock and operator error;
 - replacement-machine clone, old air-gap bundle, missing/conflicting witness,
   counter reset and read-only recovery/reconciliation under effect-disable gates;
@@ -12937,7 +13557,7 @@ Deliverables:
 
 - wire/storage/API/CLI/rule/content/hunt/export/schema/SDK/framework-package/
   OCSF/OpenTelemetry/Sigma/ATT&CK/CACAO/OpenC2/report-template/named-provider
-  compatibility matrices;
+  and MSSP customer/meter/rate/subledger/invoice compatibility matrices;
 - install, migration, rolling upgrade, rollback and downgrade-boundary evidence;
 - reproducible builds, archives, packages, SBOM, provenance and signatures.
 
@@ -12967,7 +13587,8 @@ Deliverables:
 - framework package/evaluator/registry, alert/incident/case, obligation/report/
   submission, ServiceNow synchronization and legal-source limitation scopes;
 - first-party content/effectiveness, source onboarding, threat hunts, export,
-  SOC metrics, AI monitoring/assistance, industrial protocols and MSSP scopes;
+  SOC metrics, AI monitoring/assistance, industrial protocols, MSSP isolation,
+  customer profiles, metering accuracy, resource attribution and billing scopes;
 - assessor independence, disclosure, evidence custody and retest agreements.
 
 Verification:
@@ -13084,6 +13705,8 @@ Deliverables:
   plus ServiceNow normal/outage/conflict operation;
 - first-party content/update/effectiveness, source onboarding, threat-hunt,
   optional export, named-provider, SOC metric and AI enabled/disabled exercises;
+- mandatory MSSP customer provisioning, unified SOC queue, contract/SLA, usage/
+  resource statements, rating, invoice, dispute and offboarding exercises;
 - issue telemetry, support bundles, triage and safe feedback procedures.
 
 Verification:
@@ -13108,7 +13731,8 @@ Deliverables:
 - supported cluster bootstrap, expansion, repair, evacuation and administration;
 - realistic multi-tenant ingest/query/detection/response and scheduled workloads;
 - framework/obligation/report/external-sync HA under tenant isolation;
-- export/hunt/content/metric HA and admitted MSSP hierarchy isolation;
+- export/hunt/content/metric HA plus mandatory MSSP hierarchy, metering, billing
+  and customer-commercial-state isolation;
 - failover, observability, support and issue-evidence procedures.
 
 Verification:
@@ -13133,6 +13757,8 @@ Deliverables:
 - multi-region placement/failover/residency beta deployments;
 - air-gap install, trust, update, content, backup and transfer workflows;
 - disconnected first-party/ATT&CK/framework/AI-model update and no-egress proofs;
+- offline customer usage/rating/invoice operation and signed accounting-file
+  transfer/reconciliation without making external accounting availability required;
 - mode-specific support, evidence exchange and limitation documentation.
 
 Verification:
@@ -13176,7 +13802,8 @@ Goal: finish production documentation and support operations before scope freeze
 Deliverables:
 
 - operator, security, developer, SDK, detector, threat-hunter, content-author,
-  source-onboarding, MSSP and incident-response manuals;
+  source-onboarding, MSSP/customer administration, metering methodology, billing,
+  invoice/accounting reconciliation and incident-response manuals;
 - framework pack author/validator, package-source/limitation, obligation/report/
   submission and ServiceNow field-authority/reconciliation manuals;
 - named-provider, OCSF/OpenTelemetry/Sigma/ATT&CK, data export/portability,
@@ -13237,8 +13864,10 @@ Deliverables:
   fail-closed lease/staleness handling were not made optional;
 - framework/provider audit proving every `v0.344.7` named-pack/national-profile/
   authoritative-Wasm decision and the ServiceNow claim closed at its exact stop.
-- modern-SIEM audit proving `v0.100.2` external-lake, DSPM/EASM, OT/ICS, MSSP and
+- modern-SIEM audit proving `v0.100.2` external-lake, DSPM/EASM, OT/ICS and
   named-national-profile decisions reached their reserved closure gates;
+- mandatory MSSP audit proving every `v0.474.2`–`v0.474.27` isolation, customer,
+  SLA, metering, resource-attribution, billing and HA stop passed;
 - mandatory first-party content, current OCSF/OpenTelemetry/ATT&CK/Sigma support,
   hunt/effectiveness/export/onboarding/SOC-metric and AI closure audit.
 
@@ -13256,6 +13885,8 @@ Verification:
 - reject a generic engine with no minimum first-party content, stale ATT&CK/
   schema/rule standards, absent hunt/effectiveness workflows, implicit egress,
   autonomous AI authority or an unresolved extended-scope option;
+- reject any attempt to mark MSSP, customer administration, resource metering or
+  billing as optional, disabled, deferred or satisfied by an external product;
 - scan APIs/configuration/UI/docs for implied or orphaned support claims;
 - independent scope-closure and product-claim pentest.
 
@@ -13272,8 +13903,9 @@ Deliverables:
 
 - public API, CLI, wire, storage, rule, framework-package, regulatory-report,
   submission-receipt, external-sync, export, hunt, content/effectiveness,
-  OCSF/OpenTelemetry/Sigma/ATT&CK/CACAO/OpenC2, named-provider, AI, schema and
-  admitted SDK baselines;
+  OCSF/OpenTelemetry/Sigma/ATT&CK/CACAO/OpenC2, named-provider, AI, MSSP customer/
+  contract/meter/rate/subledger/invoice/accounting, schema and admitted SDK
+  baselines;
 - compatibility manifests, migration guarantees and explicit unstable exclusions;
 - change-control rule allowing only security/correctness/release-blocking fixes.
 
@@ -13299,8 +13931,9 @@ Deliverables:
 - final toolchain/dependency/unsafe/action inventory and locked build inputs;
 - application packages, approved signed framework packs, regulatory templates,
   first-party content, ATT&CK/schema/semantic-convention fixtures, AI model/
-  prompt assets where admitted, conformance corpora, archives, SBOM, provenance,
-  checksums and signing procedures;
+  prompt assets where admitted, metering/rating/accounting conformance corpora,
+  approved invoice render templates, archives, SBOM, provenance, checksums and
+  signing procedures;
 - installation metadata and publication prohibition for every internal crate.
 
 Verification:
@@ -13333,6 +13966,8 @@ Verification:
 - end-to-end qualification of current OCSF/OpenTelemetry/ATT&CK/Sigma profiles,
   first-party content, source onboarding, hunting, effectiveness measurement,
   data export, SOC metrics, CACAO/OpenC2 and admitted AI boundaries;
+- mandatory MSSP hierarchy, unified SOC, customer lifecycle, SLA, ingest/storage/
+  CPU/memory meters, rating, billing, portals, failover and reconciliation;
 - final independent full-product pentest with no critical/high finding.
 
 Exit criteria: every 1.0 gate passes on one exact commit; any change requires a
@@ -13560,9 +14195,19 @@ explicit maintainer authorization and never publishes internal crates.
   disabled by default, proposal-only, provenance- and policy-bound, resistant to
   prompt injection, grounded with citations, TEVV-tested and unable to close an
   alert, declare an incident, determine an obligation or dispatch an action.
-- Conditional external query-in-place, DSPM/EASM, passive OT/ICS, MSSP tenancy
-  and named national NIS2 scope each has completed implementation evidence or a
-  tested explicit non-goal; admitted OT remains passive and automatic OT response
+- Mandatory MSSP operation provides isolated customer spaces and a unified SOC,
+  versioned customer/contact/contract/SLA records, trustworthy ingest/storage/
+  CPU/memory/IO/network usage, deterministic rating, immutable charge/invoice
+  history, customer/provider portals, accounting reconciliation and HA.
+- Customer resource reports distinguish exact, estimated and unavailable
+  attribution; CPU averages derive from core-time and covered capacity, memory
+  averages from byte-time, and shared overhead is never silently reassigned.
+- Every invoice line reconciles to immutable meter, contract and rate identities;
+  corrections use linked ledger/invoice entries, while direct card/payment-rail
+  processing and automatic tax-compliance claims remain explicit non-goals.
+- Conditional external query-in-place, DSPM/EASM, passive OT/ICS and named
+  national NIS2 scope each has completed implementation evidence or a tested
+  explicit non-goal; admitted OT remains passive and automatic OT response
   remains outside the 1.0 claim.
 - Every optional capability in the pre-1.0 decision register is implemented and
   evidenced or is an explicit tested non-goal; none remains conditional or `TBD`.

@@ -30,7 +30,7 @@ The sequence remains:
 | `v0.270.0`–`v0.343.6` | API, compartmented platform vault, isolated connector host, individually admitted cloud/identity/SaaS/source-control/network/email/EDR providers, governed source onboarding, conditional DSPM/EASM, cloud archive/stream, passive OT/ICS and PCAP series, signed first-party content, continuous detection effectiveness, notifications, and disabled-by-default security-data export |
 | `v0.344.1`–`v0.406.3` | semantic entity boundaries, signed bounded framework engine, structured alert/formal-incident/case lifecycle, default/ENISA/NIST/NIS2/DORA/GDPR packs, obligations/reports/submission receipts, formal hunts, identity/auth, live forensics, dashboards, APIs, authorization/audit, specialized local UIs and canonical SOC metrics |
 | `v0.407.0`–`v0.458.0` | non-authoritative read-only Wasm/response, CACAO 2.0 and OpenC2 2.0 interoperability, action recovery, named ServiceNow action/reconciliation, node measurement/attestation and optional hardware-monotonic-anchor decisions, server integrity, tenant audit/identifier/pseudonym policy, and all-plane single-node tenant lifecycle conformance |
-| `v0.459.0`–`v0.484.1` | expanded state matrix, operational CFT/engine, framework/report/external-sync/export/hunt/content/effectiveness/metric HA, optional MSSP tenancy, five-domain-independent and freshness-bounded scheduler witnessing, cluster acknowledgement extension before quorum activation, tenant/audit propagation, distributed coverage extension/reconciliation, routing/proxy trust, node quarantine, SRE/DR/scale, and cluster administration |
+| `v0.459.0`–`v0.484.1` | expanded state matrix, operational CFT/engine, framework/report/external-sync/export/hunt/content/effectiveness/metric HA, mandatory MSSP hierarchy and unified isolated SOC, customer/contact/contract/SLA administration, trustworthy ingest/storage/CPU/memory/IO/network metering, rating, billing/invoices/accounting reconciliation and commercial-state HA, five-domain-independent scheduler witnessing, cluster acknowledgement/quorum activation, tenant/audit propagation, distributed coverage/reconciliation, routing/proxy trust, node quarantine, SRE/DR/scale, and cluster administration |
 | `v0.485.0`–`v0.520.0` | AI workload security content and optional proposal-only assistance split across authority, registry, provenance, data policy, prompt-injection isolation, grounding, drafting, TEVV, drift, local/external runtime and integration stops, followed by separate privacy-policy, field/purpose, residency, retention/deletion and compliance-workflow stops |
 | `v0.530.0` | approved-cryptographic-mode admission or explicit rejection |
 | `v0.540.0`–`v0.570.0` | separate endpoint, ingest/storage, query/detection/analyst, and cluster/recovery performance campaigns |
@@ -130,6 +130,16 @@ architecture:
 - AI workload monitoring and detection are separate from optional assistance;
   assistance is proposal-only, provenance/grounding/TEVV-bound and cannot close
   alerts, declare incidents, determine obligations or dispatch actions;
+- MSSP is mandatory: each customer retains separate identity, keys, evidence,
+  policy, audit, incident and commercial authority while an explicitly delegated
+  provider receives one unified but tenant-preserving SOC queue;
+- customer/legal profiles, verified contacts/escalation, effective-dated service
+  contracts/entitlements and reproducible SLA/OLA calendars are minimal managed-
+  service metadata rather than a general CRM;
+- usage and billing truth form one trace: signed meter observations distinguish
+  exact/estimated/unavailable quality, CPU core-time and memory byte-time produce
+  honest averages, shared overhead remains separate, and immutable rates/charges/
+  invoices reconcile without floating-point money or direct payment processing;
 - response approval binds the exact effect plan, with reversible,
   compensatable, and irreversible recovery classes;
 - uncertain external effects use durable dispatch and reconciliation rather
@@ -195,12 +205,18 @@ remain `v0.316.0`, `v0.181.0`, `v0.268.0`, `v0.235.0` and `v0.308.0`. Rejected
 options skip implementation but still pass the tested non-goal integration gate.
 Admitted work may add more intermediate versions rather than enlarge that gate.
 
-`v0.100.2` decides external data-lake query-in-place, DSPM/EASM, passive OT/ICS,
-MSSP hierarchical tenancy and named national NIS2-profile scope. Admitted work
-uses the small implementation series ending at `v0.101.3`, `v0.298.6`,
-`v0.318.6`, `v0.474.6` or `v0.360.15`; rejection still requires tested absence,
-fail-closed behavior and explicit documentation. Automatic OT response remains a
-1.0 non-goal even when passive OT monitoring is admitted.
+`v0.100.2` decides external data-lake query-in-place, DSPM/EASM, passive OT/ICS
+and named national NIS2-profile scope. Admitted work uses the small implementation
+series ending at `v0.101.3`, `v0.298.6`, `v0.318.6` or `v0.360.15`; rejection
+still requires tested absence, fail-closed behavior and explicit documentation.
+Automatic OT response remains a 1.0 non-goal even when passive OT monitoring is
+admitted.
+
+MSSP operation is not an option. `v0.474.2`–`v0.474.6` implement customer-
+isolated hierarchy and the unified SOC; `v0.474.7`–`v0.474.27` implement minimal
+customer/commercial profiles, escalation, entitlements, SLA, usage/resource
+metering, rating, billing, invoices, accounting reconciliation, UI, HA and final
+independent closure. `v0.730.0` fails if any part is absent.
 
 Named providers, eBPF/driver surfaces, Aesynx support, Wasm/AI enablement,
 privileged OS runtime measurement, hardware remote attestation, hardware/OS

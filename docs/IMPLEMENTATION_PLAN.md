@@ -34,7 +34,7 @@ Build Vakaheim into a self-contained security evidence platform that can:
   proposal-only and outside authoritative incident/response decisions;
 - operate as a mandatory managed-security platform with isolated customer spaces,
   a unified SOC, customer/service/SLA administration, trustworthy usage/resource
-  metering and an auditable billing subledger;
+  metering and auditable contract-consumption reporting;
 - operate as a single node, cluster, sovereign federation, air-gapped system,
   endpoint collector, or embedded portable core;
 - expose a deliberately scoped SDK before production 1.0.
@@ -210,11 +210,12 @@ sessions, regions and restored state.
 
 The product stores only the commercial metadata required to deliver the security
 service: legal/display identity, external references, contacts/escalation,
-service contract and entitlements, SLA/OLA calendar, meter/rate identities,
-billing subledger, invoices, disputes and accounting-delivery state. It is not a
-general CRM, ERP, tax engine or payment processor. Direct payment-card/rail
-processing remains outside 1.0; Vakaheim owns immutable security-service usage,
-rating and invoice lineage plus a reconciled accounting boundary.
+service contract and entitlements, SLA/OLA calendar, meter identities, resource
+envelopes, consumption statements, disputes/recommendations and external-delivery
+state. It is not a CRM, contract master, pricing/billing system, ERP, tax engine
+or payment processor. The provider's signed agreement and business systems remain
+commercially authoritative; Vakaheim owns immutable security-service usage and
+best-effort contract comparison plus a reconciled evidence-export boundary.
 
 Resource metering reports observed consumption rather than false precision.
 Attributable CPU is accumulated as core-time and converted to average cores or
@@ -691,8 +692,8 @@ and external synchronization journals receive separate `v0.468.1`–`v0.468.2`
 HA contracts. Export receives `v0.468.3`; hunt, content, effectiveness and SOC-
 metric state receive `v0.468.4`. Mandatory MSSP isolation and unified SOC work
 lands at `v0.474.2`–`v0.474.6`; customer profiles, contacts, contracts/SLA,
-usage/resource metering, rating, billing, portals, HA and commercial security
-continue through `v0.474.27`.
+usage/resource metering, contract comparisons/statements, portals, HA and
+customer-agreement-data security continue through `v0.474.27`.
 Failover cannot change a deterministic assessment, move a deadline
 forward, duplicate a submission/ServiceNow action, erase a conflict or convert
 an unknown external outcome into success.
@@ -758,21 +759,23 @@ pseudonym stability, linkage-key expiry and any re-identification authority are
 closed before all-plane lifecycle testing.
 
 MSSP customer identity is separate from tenant identity: one customer may own
-multiple tenant/data-residency domains, while display names and CRM/accounting
+multiple tenant/data-residency domains, while display names and CRM/contract
 references never grant authority. Provider delegation is capability-scoped and
 revocable. A federated SOC queue carries only authorized tenant-bound metadata;
 opening evidence, querying, exporting or acting revalidates customer capability.
 Provider-managed content can be shared, but evidence, decisions, tuning and
 feedback cannot cross customers without an explicit privacy/minimum-cohort rule.
 
-Meter observations, aggregates, contracts, rates, charge entries and invoices
-are distinct immutable/versioned state classes over the operational-state
-substrate. Ingest, stored byte-time, CPU core-time, memory byte-time, IO/network
-and workload activity reconcile through deterministic aggregation and rating.
+Meter observations, aggregates, contract envelopes, period statements and
+recommendations are distinct immutable/versioned state classes over the
+operational-state substrate. Ingest, stored byte-time, CPU core-time, memory
+byte-time, IO/network and workload activity reconcile through deterministic
+aggregation and contract comparison.
 Commercial profiles and contacts use separate keys/field policy from evidence
-and the credential vault. Period close, invoice approval, credits and accounting
-delivery use separation of duties, idempotency, audit and unknown-outcome
-reconciliation; failover cannot duplicate or erase a charge.
+and the credential vault. Statement finalization/correction, agreement-envelope
+changes, recommendations and external delivery use separation of duties,
+idempotency, audit and unknown-outcome reconciliation; failover cannot duplicate
+or erase observed use.
 
 ### Stage L: product completion
 
@@ -816,7 +819,7 @@ not permission to create empty crates prematurely.
 | Control | `-control`, `-auth`, `-authorization`, `-audit`, `-tenant-id`, `-audit-pseudonym`, `-pki`, `-credential-vault`, `-node-integrity`, `-attestation`, `-opstate`, `-cluster`, `-federation` | portable identity/policy; explicit `std` services |
 | Framework | `-framework-core`, `-framework-package`, `-framework-registry`, `-obligation`, `-regulatory-report`, `-framework-sdk` | core/package/evaluator `no_std + alloc`; registry/tools hosted `std`; private only |
 | Analyst | `-finding`, `-alert`, `-incident`, `-case`, `-external-link`, `-dashboard`, `-report`, `-scheduled-report`, `-api-model`, `-api-host`, `-sdk`, `-ui-model` | mixed |
-| MSSP and commercial | `-customer`, `-service-contract`, `-sla`, `-meter-core`, `-meter-host`, `-money`, `-rating`, `-billing-ledger`, `-invoice`, `-accounting-link` | identities/meters/money/ledger models `no_std + alloc`; measurement, UI and delivery hosted `std` |
+| MSSP and contract monitoring | `-customer`, `-service-contract`, `-sla`, `-meter-core`, `-meter-host`, `-resource-envelope`, `-usage-statement`, `-commercial-link` | identity/meter/contract models `no_std + alloc`; measurement, UI and delivery hosted `std` |
 | AI security | `-ai-telemetry`, `-ai-policy`, `-ai-provenance`, optional `-ai-host`, `-ai-gateway` | telemetry/policy models portable; runtimes isolated hosted `std` |
 | Verification | `-testkit`, fixtures, attack scenarios, fuzz, Kani, Loom, conformance, bench | never product dependencies |
 
@@ -834,7 +837,7 @@ A deployment may combine or separate these roles:
 - incident node: alert triage, formal incident/case/graph state, framework
   assessments, obligations, reports and external links;
 - managed-service node: customer/service/SLA administration, unified isolated
-  queues, usage aggregation, rating, billing, invoice and accounting workflows;
+  queues, usage aggregation, contract comparison, statements and service review;
 - action worker: isolated enrichment and response components;
 - control node: trust, configuration, policy, schemas, rules, fleet, cluster;
 - API/UI node: authorized analyst, administration, and SDK boundaries.
@@ -872,8 +875,9 @@ Testing is designed with each API, not added after it:
 - ingest/storage meter conservation, CPU core-time and memory byte-time accuracy,
   exact/estimated/unavailable quality, shared-overhead and independent OS
   measurement comparison;
-- rate/rounding, billing-period close, immutable correction, invoice/credit,
-  accounting unknown-outcome, customer portal and meter-to-invoice reconciliation;
+- contract-envelope comparison, statement finalization/correction, recommendation,
+  external-system unknown outcome, customer portal and meter-to-statement
+  reconciliation;
 - framework package canonical/conformance/negative corpora, legal-source review,
   historical shadow replay and obligation/deadline time-uncertainty models;
 - alert/incident/case/report/external-sync state machines and unknown-outcome
@@ -955,10 +959,11 @@ AI workloads are monitored; optional assistance remains proposal-only,
 provenance-bound and incapable of authoritative workflow or response effects.
 It requires mandatory MSSP hierarchy and unified customer-isolated SOC operation,
 minimal customer/contact/contract/SLA administration, trustworthy ingest/storage/
-CPU/memory/IO/network metering, deterministic rating, immutable billing/invoice
-lineage, transparent customer/provider portals, accounting reconciliation and HA.
-Direct payment processing is not required, but every billed quantity and
-correction must reconcile to immutable meter, contract and rate identities.
+CPU/memory/IO/network metering, best-effort resource-envelope comparison,
+immutable consumption statements, transparent customer/provider portals,
+external business-system reconciliation and HA. Pricing, invoices, payments and
+the master agreement stay outside Vakaheim; every reported quantity/correction
+must reconcile to immutable meter, aggregation and contract-envelope identities.
 It requires the framework-neutral default workflow, admitted signed pack set,
 structured alert/incident/closure semantics, exact obligation clocks, report
 payload/receipt evidence, ServiceNow conflict-safe synchronization and their HA

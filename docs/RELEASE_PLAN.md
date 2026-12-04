@@ -472,13 +472,21 @@ Deliverables:
 - pinned baseline hash, MAC, signature, AEAD, KDF and CSPRNG implementations;
 - opaque key objects, import/generation/use/destruction policy, domain separation,
   constant-time handling and documented zeroization limits;
-- portable first-party implementation only; OS-backed adapters are prohibited
-  until the host-boundary proof and `v0.10.4`;
-- blocking zero-third-party feasibility decision.
+- select an independently reviewed backend per supported platform, preferring
+  OS or hardware services behind a private adapter. Bring the required host
+  boundary proof forward from v0.10.1 before admitting such an adapter here.
+  v0.10.4 extends platform coverage. Portable consumers use opaque handles
+  and long-term keys stay inside the provider;
+- record the backend version, independent review scope, supported operations,
+  configuration and residual risks. Keep the workspace crate graph first-party.
+  Block dependent operations wherever an eligible backend is unavailable.
 
 Verification:
 
 - official known-answer/Monte Carlo where applicable, negative and misuse tests;
+- reject unreviewed backends, key extraction, wrong-purpose handles and silent
+  software fallback. Require separate module/configuration validation evidence
+  for regulated-mode claims at v0.530.0;
 - cross-provider/cross-platform equivalence, invalid keys/nonces, entropy failure,
   downgrade and algorithm-confusion attacks;
 - timing-oriented review, secret debug/clone/serialization rejection and forced

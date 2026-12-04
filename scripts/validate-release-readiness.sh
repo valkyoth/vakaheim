@@ -2,6 +2,7 @@
 set -eu
 
 tag="${1:-}"
+sh "$(dirname "$0")/check_release_tree.sh"
 case "$tag" in
     v[0-9]*.[0-9]*.[0-9]*) ;;
     *)

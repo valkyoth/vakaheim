@@ -22,6 +22,11 @@ security, test, dependency, publishing, modularity, and pentest gates.
 
 ## Verification
 
+The assessment of `198cc19` led to whole-worktree release checks and checksum-
+pinned security tool binaries in Linux CI. Future crypto admission at v0.4.3
+requires an independently reviewed backend. Regression fixtures exercise
+unstaged, staged and untracked changes, candidate changes, and tool substitution.
+
 Run:
 
 ```bash

@@ -34,6 +34,17 @@ git commit -qm report --no-gpg-sign
 reject unsigned
 git commit -qS --amend --no-edit
 "$gate" v0.1.0
+touch scratch
+reject untracked
+rm scratch
+notes=release-notes/RELEASE_NOTES_0.1.0.md
+echo changed >> "$notes"
+reject modified
+git add "$notes"
+reject staged
+git restore --source=HEAD --staged --worktree "$notes"
+"$gate" v0.1.0
+if sh "$(dirname "$gate")/check_release_tree.sh" "$parent"; then exit 1; fi
 cp "$fixture/tester.pub" "$VAKAHEIM_TESTER_REVOKED"
 reject revoked
 : > "$VAKAHEIM_TESTER_REVOKED"

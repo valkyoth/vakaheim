@@ -6,6 +6,7 @@ scripts/check_shell_syntax.sh
 scripts/check_doc_links.sh
 scripts/check_release_plan.sh
 sh scripts/test_release_readiness.sh
+sh scripts/test_ci_security_tools.sh
 scripts/validate-release-metadata.sh
 scripts/validate-engineering-policy.sh
 scripts/validate-modularity-policy.sh

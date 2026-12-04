@@ -25,7 +25,10 @@ creating a GitHub release. Those actions require an explicit maintainer request.
    exact reviewed commit, tools, evidence, and residual risks.
 7. The tester SSH-signs the report-only commit as the direct child of the reviewed
    commit. The report's `Tester` field names the exact OpenSSH signer principal.
-8. Run readiness validation again.
+8. Run the version gate on the clean candidate. Push for GitHub checks. If CI
+   reports a finding, fix it, add the finding and regression evidence to the
+   assessment history, and verify the updated candidate. Tag and push the tag
+   once GitHub checks pass for the exact assessed candidate.
 
 For offline verification, the release operator supplies absolute paths in
 `VAKAHEIM_TESTER_SIGNERS` and `VAKAHEIM_TESTER_REVOKED` from an independently

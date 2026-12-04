@@ -14,7 +14,7 @@ if [ "$pinned_rust" != "$latest_rust" ]; then
 fi
 
 for tool in cargo-deny cargo-audit cargo-sbom; do
-    pinned="$(sed -n "s/.*cargo install --locked $tool --version \([0-9][^ ]*\).*/\1/p" "$ci_file" | head -n 1)"
+    pinned="$(awk -v tool="$tool" '$1 == tool {print $2}' scripts/ci-tools.lock)"
     latest="$(cargo info "$tool" | sed -n 's/^version: //p' | head -n 1)"
     test -n "$pinned"
     test -n "$latest"

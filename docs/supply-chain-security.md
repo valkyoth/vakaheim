@@ -32,3 +32,11 @@ decision covering need, alternatives, source, license, maintainership,
 features, `no_std` impact, transitive graph, unsafe code, cryptographic review,
 tests, update plan, replacement plan, and pentest scope. Admission is not
 implied by documentation and requires explicit maintainer direction.
+
+## CI tool artifacts
+
+The Linux security job reads the tool version, upstream release URL, archive
+member and SHA-256 from `scripts/ci-tools.lock`. Review the upstream release
+and digest when updating a pin. The installer checks the downloaded bytes
+before extraction or execution. This protects the job from artifact
+substitution after review. Trust in the upstream build remains in scope.

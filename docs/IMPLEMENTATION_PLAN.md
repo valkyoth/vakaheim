@@ -237,7 +237,9 @@ forensic acquisition, UI, authentication, Wasm, SOAR, and disaster recovery.
 
 An interface milestone cannot satisfy a consumer dependency by itself.
 `v0.4.3` implements the mandatory baseline cryptographic provider before source
-digests or signatures. `v0.4.4` defines portable time-trust semantics;
+digests or signatures. Select an independently reviewed backend behind opaque
+key handles and qualify any needed OS boundary before first use. Additional
+platform adapters follow at v0.10.4. `v0.4.4` defines portable time-trust semantics;
 `v0.10.2` measures hosted clocks and `v0.30.2` adds network refinement.
 Device keystore/spool keys and local PKI precede enrollment and agent spooling;
 the connector credential vault precedes the connector host. A provider that

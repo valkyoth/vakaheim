@@ -36,8 +36,8 @@ for path in $required; do
 done
 
 grep -q '^version = "0.1.0"$' Cargo.toml
-grep -q '^rust-version = "1.97.1"$' Cargo.toml
-grep -q '^channel = "1.97.1"$' rust-toolchain.toml
+grep -q '^rust-version = "1.100.1"$' Cargo.toml
+grep -q '^channel = "1.100.1"$' rust-toolchain.toml
 grep -q '^license = "EUPL-1.2"$' Cargo.toml
 grep -q '^## \[0.1.0\]' CHANGELOG.md
 grep -q '^# Vakaheim 0.1.0 Release Notes' release-notes/RELEASE_NOTES_0.1.0.md

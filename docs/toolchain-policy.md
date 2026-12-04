@@ -1,7 +1,7 @@
 # Toolchain Policy
 
 Vakaheim uses the latest stable Rust release, including the latest stable patch.
-The current pin is Rust 1.97.1.
+The current pin is Rust 1.100.1.
 
 The same value must appear in `rust-toolchain.toml` and Cargo workspace package
 metadata. Rustfmt and Clippy are mandatory. CI tools and GitHub Actions are

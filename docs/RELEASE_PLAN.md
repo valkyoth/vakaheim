@@ -286,7 +286,7 @@ never a container for hidden work.
 
 ### v0.1.0 — Architecture Constitution
 
-Status: in implementation
+Status: implementation stop, awaiting independent exact-commit pentest
 
 Goal: establish the repository and security laws before product code grows.
 
@@ -297,7 +297,7 @@ Deliverables:
   policies;
 - threat model, architecture, implementation plan, version plan, README,
   security process, GitHub files, CI, release notes, and test scripts;
-- Rust 1.97.1 and current security-tool/action pins.
+- Rust 1.100.1 and current security-tool/action pins.
 - trusted-tester identity, signature/attestation, trust-root, rotation,
   revocation, and offline report-verification contract.
 

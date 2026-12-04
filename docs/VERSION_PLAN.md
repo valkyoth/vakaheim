@@ -277,7 +277,7 @@ workflow and fail-closed absence/disable behavior are not.
 ## Non-Negotiable Boundaries
 
 Every detailed milestone inherits the repository constitution: latest approved
-stable Rust (currently pinned to 1.97.1 until a tested update), `no_std`-first
+stable Rust (currently pinned to 1.100.1 until a tested update), `no_std`-first
 core crates, no source file above 500 lines, no unsafe code by default, no
 third-party crates, no crates.io publication, and exact-commit security testing.
 The review suggestion to relax the third-party rule was deliberately not

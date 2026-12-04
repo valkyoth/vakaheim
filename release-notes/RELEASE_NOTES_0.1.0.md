@@ -6,7 +6,7 @@ Status: implementation foundation; not tag-ready until pentest passes
 
 Version 0.1.0 establishes Vakaheim's architecture and repository constitution.
 It creates the dependency-free `no_std` facade and two foundation boundary
-crates, pins Rust 1.97.1, defines the complete release road to 1.0, and adds
+crates, pins Rust 1.100.1, defines the complete release road to 1.0, and adds
 security, test, dependency, publishing, modularity, and pentest gates.
 
 ## Security
@@ -17,6 +17,8 @@ security, test, dependency, publishing, modularity, and pentest gates.
 - Rust files are limited to 500 lines.
 - GitHub CodeQL uses default setup rather than an advanced workflow.
 - Exact-commit pentest evidence is required before a version tag.
+- Offline verification binds the tester principal to the SSH-signed report
+  commit and checks the operator's current revocation list.
 
 ## Verification
 

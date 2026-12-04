@@ -15,7 +15,7 @@ aarch64-apple-ios
 case "$mode" in
     --install)
         # Installation is a networked setup/release action, not a normal check.
-        rustup target add --toolchain 1.97.1 $targets
+        rustup target add --toolchain 1.100.1 $targets
         ;;
     check) ;;
     *)
@@ -24,7 +24,7 @@ case "$mode" in
         ;;
 esac
 
-installed="$(rustup target list --installed --toolchain 1.97.1)"
+installed="$(rustup target list --installed --toolchain 1.100.1)"
 for target in $targets; do
     if ! printf '%s\n' "$installed" | grep -qx "$target"; then
         echo "missing Rust target $target; rerun with --install" >&2

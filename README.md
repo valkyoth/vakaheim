@@ -47,7 +47,7 @@ Vakaheim is licensed under the European Union Public Licence 1.2.
 
 | Capability | Status | Current scope |
 | --- | --- | --- |
-| Rust workspace | Active | Edition 2024, resolver 3, stable Rust 1.97.1 pinned |
+| Rust workspace | Active | Edition 2024, resolver 3, stable Rust 1.100.1 pinned |
 | `no_std` core | Active | The facade and initial foundation crates compile without `std` |
 | Dependency policy | Active | No third-party runtime, build, or development crates |
 | Publishing policy | Active | Every crate has `publish = false`; crates.io publication is prohibited |

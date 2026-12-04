@@ -7,6 +7,8 @@ on:
   pull_request:
     branches:
       - main
+  schedule:
+    - cron: '30 5 * * 1'
 
 permissions:
   contents: read
@@ -15,6 +17,13 @@ env:
   CARGO_TERM_COLOR: always
 
 jobs:
+  freshness:
+    if: github.event_name == 'schedule'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - run: scripts/check_latest_tools.sh
+
   portable:
     name: Test ${{ matrix.os }}
     strategy:
@@ -44,8 +53,8 @@ jobs:
         run: rustup show
       - name: Install security tools
         run: |
-          cargo install --locked cargo-deny --version 0.20.2
-          cargo install --locked cargo-audit --version 0.22.2
+          cargo install --locked cargo-deny --version 0.22.3
+          cargo install --locked cargo-audit --version 0.23.0
           cargo install --locked cargo-sbom --version 0.10.0
       - name: Run local gate
         run: scripts/checks.sh

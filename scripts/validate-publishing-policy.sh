@@ -9,7 +9,16 @@ for manifest in crates/*/Cargo.toml; do
     fi
 done
 
-metadata="$(cargo metadata --format-version 1 --locked)"
+metadata="$(cargo metadata --format-version 1 --all-features --locked --offline)"
+printf '%s\n' "$metadata" | python3 -c '
+import json, pathlib, sys
+m = json.load(sys.stdin)
+root = pathlib.Path(m["workspace_root"]).resolve()
+members = set(m["workspace_members"])
+for p in m["packages"]:
+    if p["id"] not in members or not pathlib.Path(p["manifest_path"]).resolve().is_relative_to(root):
+        sys.exit("dependency outside the local workspace: " + p["name"])
+'
 if printf '%s\n' "$metadata" | grep -Eq '"source":"(registry|git)\+'; then
     echo "third-party registry or git package found in Cargo metadata" >&2
     failed=1

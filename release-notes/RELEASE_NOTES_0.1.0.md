@@ -17,8 +17,7 @@ security, test, dependency, publishing, modularity, and pentest gates.
 - Rust files are limited to 500 lines.
 - GitHub CodeQL uses default setup rather than an advanced workflow.
 - Exact-commit pentest evidence is required before a version tag.
-- Offline verification binds the tester principal to the SSH-signed report
-  commit and checks the operator's current revocation list.
+- Record the testing tool and discussion date alongside the reviewed commit.
 
 ## Verification
 

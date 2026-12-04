@@ -66,9 +66,7 @@ designed before implementation.
 
 ## Review Rule
 
-A forged tester identity could authorize a release with a fabricated report.
-The offline readiness gate verifies the SSH-signed report commit against the
-operator's trusted principals and revoked keys and checks its implementation parent.
+The maintainer supplies the testing tool name. The gate checks the report fields and the reviewed commit against Git history. Attribution relies on the maintainer.
 
 Every release records a threat-model delta. New data flows, privilege,
 dependencies, unsafe code, formats, protocols, persistence, cryptography, or

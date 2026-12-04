@@ -74,13 +74,9 @@ Wasm, and OS milestones each include an explicit no-third-party feasibility
 gate; inability to meet it splits or blocks the milestone rather than silently
 admitting a crate.
 
-### Release assessment authenticity
+### Release assessment record
 
-Plain text is insufficient evidence of tester identity. `v0.1.0` now requires
-the exact-commit assessment to carry a verifiable trusted-tester signature or
-attestation in addition to commit ancestry and report fields. Trust-root,
-revocation, offline verification, and key-rotation procedures are part of that
-gate.
+Record the testing tool named by the maintainer, discussion date, result, scope and exact reviewed commit in the versioned report.
 
 ### Consensus claim
 
@@ -911,8 +907,7 @@ Testing is designed with each API, not added after it:
 - upgrade, rollback, backup, restore, repair, and migration tests;
 - performance regression with hardware, dataset, configuration, and commit;
 - independent pentest for every exact release implementation.
-- trusted-tester cryptographic attestation and offline verification for every
-  permanent passing assessment.
+- tool attribution and discussion date for each passing assessment.
 
 Tests must avoid production dependencies. Test-only utilities are internal
 workspace crates or repository scripts.

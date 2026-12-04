@@ -35,8 +35,7 @@ Every release requires:
 - milestone-specific negative, adversarial, portability, upgrade, recovery,
   performance, conformance, fuzz, formal, or concurrency evidence as relevant;
 - no unresolved critical or high security finding;
-- exact-commit pentest, a permanent passing report, and a verifiable trusted-
-  tester signature or attestation with an offline trust/revocation procedure;
+- exact-commit pentest and a permanent passing report with tool name and discussion date;
 - a clean statement of known limitations and unsupported capabilities.
 
 Verification listed below is additive to repository-wide gates. It never
@@ -298,16 +297,14 @@ Deliverables:
 - threat model, architecture, implementation plan, version plan, README,
   security process, GitHub files, CI, release notes, and test scripts;
 - Rust 1.100.1 and current security-tool/action pins.
-- trusted-tester identity, signature/attestation, trust-root, rotation,
-  revocation, and offline report-verification contract.
+- pentest report fields and reviewed-commit verification.
 
 Verification:
 
 - compile, test, lint, doc, `no_std`, target-family, manifest-source,
   no-publication, root-documentation, file-length, and shell checks;
 - cargo-deny, cargo-audit, SBOM check, and live tool freshness check;
-- reject an unsigned, untrusted, revoked, wrong-commit, or unverifiable
-  assessment report;
+- reject missing tool/date, wrong-commit or failing assessment records;
 - review that no operational SIEM capability is claimed.
 
 Exit criteria: all constitutional gates pass and limitations are explicit.

@@ -19,6 +19,11 @@ until the work and evidence are complete.
 
 The sequence remains:
 
+First-party reuse starts at the first consumer. `v0.4.1` uses `sanitization`
+for secret memory, `v0.4.3` owns Brynja selection and migration by capability,
+and `v0.4.5` and `v0.392.1` use `base64-ng` for PEM and JOSE respectively.
+Later consumers inherit these choices.
+
 | Range | Context |
 | --- | --- |
 | `v0.1.0`–`v0.20.14` | early fixture governance, portable/host crypto, split time, text/certificate codecs, operator authority, local tenant lifecycle/control, exact OCSF support, OpenTelemetry cross-signal/AI workload models, runtime/TLS, device keys/PKI, encrypted raw persistence, and objectives |

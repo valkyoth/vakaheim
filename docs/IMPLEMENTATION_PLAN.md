@@ -237,8 +237,11 @@ forensic acquisition, UI, authentication, Wasm, SOAR, and disaster recovery.
 
 An interface milestone cannot satisfy a consumer dependency by itself.
 `v0.4.3` implements the mandatory baseline cryptographic provider before source
-digests or signatures. Select an independently reviewed backend behind opaque
-key handles and qualify any needed OS boundary before first use. Additional
+digests or signatures. Prefer available Brynja operations behind opaque key
+handles under the owner's acceptance of its current testing gaps. Apply this
+selection to later TLS, PKI, storage, signing and verification consumers.
+Track missing capabilities and migrate the temporary provider as specified in
+`v0.4.3`. Qualify any needed OS boundary before first use. Additional
 platform adapters follow at v0.10.4. `v0.4.4` defines portable time-trust semantics;
 `v0.10.2` measures hosted clocks and `v0.30.2` adds network refinement.
 Device keystore/spool keys and local PKI precede enrollment and agent spooling;

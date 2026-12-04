@@ -421,6 +421,9 @@ Deliverables:
   zeroization-limit rules, with narrow OS/hardware-provider adapter boundaries;
 - first-party or OS-provider feasibility record, known-answer fixtures and
   unsupported-provider fail-closed behavior under the no-third-party rule.
+- Use `sanitization` for Vakaheim-owned secret buffers that need redaction
+  and clearing on drop, including failure paths. Exercise its portable profile
+  with default features disabled. Keep provider-owned keys behind handles.
 
 Verification:
 
@@ -472,11 +475,18 @@ Deliverables:
 - pinned baseline hash, MAC, signature, AEAD, KDF and CSPRNG implementations;
 - opaque key objects, import/generation/use/destruction policy, domain separation,
   constant-time handling and documented zeroization limits;
-- select an independently reviewed backend per supported platform, preferring
-  OS or hardware services behind a private adapter. Bring the required host
-  boundary proof forward from v0.10.1 before admitting such an adapter here.
-  v0.10.4 extends platform coverage. Portable consumers use opaque handles
-  and long-term keys stay inside the provider;
+- Prefer `brynja` for each implemented operation its public API supports on
+  the target. The owner accepts incomplete Brynja testing and independent
+  review for baseline integration. Record the pinned revision, upstream
+  evidence and outstanding gaps per operation. Run Vakaheim's consumer tests.
+- For a missing operation or platform capability, select an explicitly
+  configured reviewed first-party, OS or hardware module behind the same
+  interface. Bring the v0.10.1 host proof forward for any hosted adapter.
+  Record what Brynja needs to support to replace it, including key custody.
+  Recheck on Brynja updates and at each consuming milestone. Once available,
+  run cross-provider vectors, verify existing signatures and decrypt stored
+  fixtures across the transition, then switch new operations to Brynja.
+  Keep hardware-bound keys within their required boundary.
 - record the backend version, independent review scope, supported operations,
   configuration and residual risks. Keep the workspace crate graph first-party.
   Block dependent operations wherever an eligible backend is unavailable.
@@ -484,7 +494,7 @@ Deliverables:
 Verification:
 
 - official known-answer/Monte Carlo where applicable, negative and misuse tests;
-- reject unreviewed backends, key extraction, wrong-purpose handles and silent
+- reject unlisted backends, key extraction, wrong-purpose handles and silent
   software fallback. Require separate module/configuration validation evidence
   for regulated-mode claims at v0.530.0;
 - cross-provider/cross-platform equivalence, invalid keys/nonces, entropy failure,
@@ -536,6 +546,8 @@ Goal: validate certificate material before TLS or PKI depends on hidden codecs.
 Deliverables:
 
 - bounded ASN.1 DER decoder/encoder, PEM armor and exact-consumption rules;
+- Use `base64-ng` with bounded caller-owned buffers for PEM bodies. Test the
+  permitted line framing, padding, trailing bits and maximum decoded length.
 - X.509 certificate, extension, name, constraint, key and status-object model;
 - canonical signature-input extraction, unknown-critical-extension behavior and
   no-third-party feasibility record.
@@ -9134,6 +9146,8 @@ workflow.
 Deliverables:
 
 - bounded JWK/JWS/JWT profiles, base64url and exact signature-input semantics;
+- Reuse `base64-ng` in strict unpadded URL-safe mode. Test wrong alphabets,
+  padding and noncanonical trailing bits while preserving original signed bytes.
 - OAuth authorization/token/error message, PKCE, state/nonce and issuer/audience
   validation primitives;
 - key-set cache/rotation, algorithm allowlist and zero-third-party feasibility.

@@ -26,6 +26,16 @@ depend on upstream network availability.
 
 ## Future Dependency Exception
 
+`sanitization`, `base64-ng` and `brynja` are owner-maintained first-party
+sources. When a milestone needs one, check the latest upstream release and
+select the smallest suitable feature set. Import the required first-party
+sources at a recorded immutable revision as private workspace path packages,
+preserving license notices and upstream provenance. Verify the resolved graph,
+SBOM, portable build and applicable unsafe boundaries. Recheck upstream fixes
+on updates. The Brynja baseline risk acceptance is scoped to its implemented
+operations. Reviewed or validated deployment profiles retain their own evidence
+requirements.
+
 The standing policy is no third-party crates. If a future security requirement
 cannot be met safely under that policy, implementation stops for a written
 decision covering need, alternatives, source, license, maintainership,
